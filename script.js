@@ -15,43 +15,6 @@ const translations = {
       p2: "比起追逐热闹的概念，我更习惯从身边的真实痛点出发亲手做工具——比如帮家长和孩子把作业批改、错题整理到打印练习卷串成顺手流程的<strong>鸭叽 AI 错题本</strong>，帮自己在多窗口切换间守住注意力的 macOS 小工具 <strong>Anchor</strong>，以及在真实制造出海业务中跑起来的 <strong>ADT 获客与跟进 CRM</strong>。",
       p3: "工作之余，我也在运营内容专栏<strong>「师姐带你玩儿AI」</strong>，用克制、说人话的方式记录一手模型实测、避坑选型和可照搬的工作流。空闲时喜欢运动、阅读和写反思笔记，保持清醒与松弛。",
     },
-    projects: {
-      errorbook: {
-        meta: "AI × 教育",
-        title: "鸭叽 AI 错题本",
-        desc: "面向家长与孩子的 AI 作业批改和错题整理工具。把拍照核对、题图裁剪重塑、举一反三到一键打印练习卷串成一条低摩擦流程，去掉多余概念，让复习真正省心。",
-        t2: "微信小程序",
-      },
-      anchor: {
-        meta: "桌面工具",
-        title: "Anchor · macOS 窗口专注保护",
-        desc: "轻量、人性化的窗口级专注保护工具。通过菜单栏与全局快捷键锁定当前工作窗口，挡住多窗口来回切换带来的注意力碎片化，同时为突发事项保留随时优雅退出的余地。",
-        t3: "专注保护",
-      },
-      adt: {
-        meta: "B2B 出海",
-        title: "ADT 海外获客与跟进 CRM",
-        desc: "服务制造出海团队的智能获客与邮件跟进系统。将海外线索发现、相关性打分、多源邮箱核验、个性化英文开发信生成与跟进看板串成可控流水线，坚持发信前人审与端到端可追溯。",
-      },
-      shijie: {
-        meta: "内容与实测",
-        title: "师姐带你玩儿AI",
-        desc: "写给想用好 AI 的聪明外行的实战内容体系。不贩卖焦虑，只围绕三件事展开：一手模型实测对比、排雷与选型指南，以及可以直接照着跑的落地工作流。",
-        t1: "小红书",
-        t2: "公众号",
-        t3: "一线实测",
-      },
-      naval: {
-        meta: "开源 Skill",
-        title: "naval-advisor",
-        desc: "将《纳瓦尔宝典》思维模型封装为跨平台 AI Agent Skill，作为职业选择、项目取舍与个人决策时的冷静校准器；日常写代码与处理事务时自动保持静默。",
-      },
-      enterprise: {
-        meta: "企业实践",
-        title: "企业 AI 知识库与 Agent 架构实践",
-        desc: "面向真实企业环境的知识库与对话助手落地探索：处理微盘与群聊资料的权限边界、版本持续更新以及常见办公文档协作，并用可扩展的 Skill / MCP 架构接入日常工作流。",
-      },
-    },
     principles: {
       p1: {
         meta: "原则 01",
@@ -72,7 +35,11 @@ const translations = {
     footer: {
       note: '如果你在做 AI 教育、企业提效，或想就以上项目交流合作，欢迎直接写信到 <a href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>。本站以纯静态方式托管于 GitHub Pages。',
     },
-    copied: "已复制邮箱",
+    ui: {
+      copied: "已复制邮箱",
+      watchDemo: "观看演示",
+      viewScreenshot: "查看截图",
+    },
   },
   en: {
     title: "Chunyan Liu",
@@ -89,43 +56,6 @@ const translations = {
       p1: "I’m an engineer and builder with <strong>13+ years of experience</strong> working on algorithms and in-browser AI at big tech. Today I work independently as a <strong>Builder and Mentor</strong>, focusing on two areas where practical AI makes a tangible difference: <strong>AI × Education</strong> and <strong>AI × Enterprise</strong>.",
       p2: "Instead of chasing buzzwords, I prefer building small, dependable tools around real everyday friction — including <strong>Yaji AI Errorbook</strong> for parents and kids reviewing homework, <strong>Anchor</strong> for humane window-level focus on macOS, and the <strong>ADT Lead-Gen &amp; Outreach CRM</strong> running in real B2B export workflows.",
       p3: "Outside of building, I write <strong>Shijie Plays AI</strong>, sharing first-hand model comparisons, candid decision guides, and repeatable workflows in plain language. Off-screen, I recharge through exercise, reading, and quiet reflection.",
-    },
-    projects: {
-      errorbook: {
-        meta: "AI × EDUCATION",
-        title: "Yaji AI Errorbook",
-        desc: "An AI homework review and mistake-tracking tool for parents and kids. Connects photo capture, problem cleanup, similar-problem practice, and printable review sheets into one calm, low-friction workflow.",
-        t2: "WeChat Mini Program",
-      },
-      anchor: {
-        meta: "DESKTOP APP",
-        title: "Anchor · macOS Focus Utility",
-        desc: "A lightweight, humane window-level focus tool for macOS. Lock into your active window via the menu bar or shortcut to curb context-switching, while keeping a calm escape hatch for real interruptions.",
-        t3: "Focus",
-      },
-      adt: {
-        meta: "B2B EXPORT",
-        title: "ADT Overseas Lead-Gen & Outreach CRM",
-        desc: "An AI-assisted B2B lead generation and outreach CRM for industrial export teams. Connects discovery, relevance scoring, multi-source email verification, English outreach, and follow-up tracking with human review.",
-      },
-      shijie: {
-        meta: "WRITING",
-        title: "Shijie Plays AI",
-        desc: "Practical AI field notes for sharp non-specialists who want results without noise. Built around three pillars: first-hand model benchmarks, candid decision guides, and copy-ready workflows.",
-        t1: "Xiaohongshu",
-        t2: "WeChat",
-        t3: "Field Notes",
-      },
-      naval: {
-        meta: "OPEN SOURCE",
-        title: "naval-advisor",
-        desc: "An open-source cross-agent Skill built on the mental models of The Almanack of Naval Ravikant. Serves as a calm sounding board for career and direction choices, staying silent during routine technical work.",
-      },
-      enterprise: {
-        meta: "ENTERPRISE",
-        title: "Enterprise AI Knowledge & Agent Workflows",
-        desc: "Hands-on architecture and practice for enterprise knowledge bases and conversational agents: permission boundaries, continuous sync from team drives and chats, office docs, and extensible Skill / MCP integration.",
-      },
     },
     principles: {
       p1: {
@@ -147,14 +77,31 @@ const translations = {
     footer: {
       note: 'Working on AI in education or enterprise workflows? Feel free to write to <a href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>. Built static and hosted on GitHub Pages.',
     },
-    copied: "Email copied",
+    ui: {
+      copied: "Email copied",
+      watchDemo: "Watch Demo",
+      viewScreenshot: "Screenshot",
+    },
   },
 };
 
 const HTML_KEYS = new Set(["about.p1", "about.p2", "about.p3", "footer.note"]);
 
+const ARROW_SVG = `<svg class="arrow-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" /></svg>`;
+const PLAY_SVG = `<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M6.3 2.84A1.5 1.5 0 0 0 4 4.11v11.78a1.5 1.5 0 0 0 2.3 1.27l9.344-5.891a1.5 1.5 0 0 0 0-2.538L6.3 2.841Z" /></svg>`;
+const LINK_SVG = `<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" /></svg>`;
+const IMAGE_SVG = `<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1 5.25A2.25 2.25 0 0 1 3.25 3h13.5A2.25 2.25 0 0 1 19 5.25v9.5A2.25 2.25 0 0 1 16.75 17H3.25A2.25 2.25 0 0 1 1 14.75v-9.5Zm1.5 5.81v3.69c0 .414.336.75.75.75h13.5a.75.75 0 0 0 .75-.75v-2.69l-2.22-2.219a.75.75 0 0 0-1.06 0l-1.91 1.909.47.47a.75.75 0 1 1-1.06 1.06L6.53 8.091a.75.75 0 0 0-1.06 0l-2.97 2.97ZM12 7a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" clip-rule="evenodd" /></svg>`;
+
 function getByPath(obj, path) {
   return path.split(".").reduce((acc, key) => (acc ? acc[key] : undefined), obj);
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
 }
 
 function getInitialLang() {
@@ -166,6 +113,136 @@ function getInitialLang() {
 }
 
 let currentLang = getInitialLang();
+
+/* Lightbox controller */
+function openLightbox({ type, src, title }) {
+  const lightbox = document.getElementById("media-lightbox");
+  const titleEl = document.getElementById("lightbox-title");
+  const bodyEl = document.getElementById("lightbox-body");
+  if (!lightbox || !titleEl || !bodyEl) return;
+
+  titleEl.textContent = title || "";
+  bodyEl.innerHTML = "";
+
+  if (type === "video") {
+    const video = document.createElement("video");
+    video.src = src;
+    video.controls = true;
+    video.autoplay = true;
+    video.playsInline = true;
+    bodyEl.appendChild(video);
+  } else {
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = title || "";
+    bodyEl.appendChild(img);
+  }
+
+  lightbox.classList.add("is-open");
+  lightbox.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+}
+
+function closeLightbox() {
+  const lightbox = document.getElementById("media-lightbox");
+  const bodyEl = document.getElementById("lightbox-body");
+  if (!lightbox || !bodyEl) return;
+
+  const video = bodyEl.querySelector("video");
+  if (video) {
+    video.pause();
+    video.removeAttribute("src");
+  }
+  bodyEl.innerHTML = "";
+  lightbox.classList.remove("is-open");
+  lightbox.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+}
+
+function renderProjects(lang) {
+  const list = document.getElementById("projects-list");
+  const projects = window.PROJECTS_CONFIG || [];
+  const ui = (translations[lang] || translations.zh).ui;
+  if (!list) return;
+
+  list.innerHTML = projects
+    .map((p) => {
+      const copy = p[lang] || p.zh;
+      const hasShot = Boolean(p.screenshot && p.screenshot.trim());
+      const hasVideo = Boolean(p.video && p.video.trim());
+      const hasPrimary = Boolean(p.primaryUrl && p.primaryUrl.trim());
+      const extraLinks = (p.links || []).filter((l) => l.url && l.url.trim());
+
+      // Left column: screenshot thumbnail when provided, otherwise clean category label
+      const leftHtml = hasShot
+        ? `<button
+            class="thumb-btn"
+            type="button"
+            data-media-type="${hasVideo ? "video" : "image"}"
+            data-media-src="${escapeHtml(hasVideo ? p.video : p.screenshot)}"
+            data-media-title="${escapeHtml(copy.title)}"
+            aria-label="${escapeHtml(hasVideo ? ui.watchDemo : ui.viewScreenshot)}: ${escapeHtml(copy.title)}"
+          >
+            <img src="${escapeHtml(p.screenshot)}" alt="${escapeHtml(copy.title)}" loading="lazy" />
+            ${
+              hasVideo
+                ? `<span class="thumb-play-badge">${PLAY_SVG}${escapeHtml(p.videoDuration || "DEMO")}</span>`
+                : ""
+            }
+          </button>`
+        : `<div class="item-left">${escapeHtml(copy.meta)}</div>`;
+
+      // Title (clickable link if primaryUrl exists)
+      const titleHtml = hasPrimary
+        ? `<h3 class="item-title"><a href="${escapeHtml(p.primaryUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(copy.title)}${ARROW_SVG}</a></h3>`
+        : `<h3 class="item-title">${escapeHtml(copy.title)}</h3>`;
+
+      // Action row: video demo button + screenshot button (if both exist) + external links
+      const actionItems = [];
+      if (hasVideo) {
+        const dur = p.videoDuration ? ` (${escapeHtml(p.videoDuration)})` : "";
+        actionItems.push(
+          `<button class="action-chip" type="button" data-media-type="video" data-media-src="${escapeHtml(p.video)}" data-media-title="${escapeHtml(copy.title)}">${PLAY_SVG}<span>${escapeHtml(ui.watchDemo)}${dur}</span></button>`
+        );
+      }
+      if (hasShot && hasVideo) {
+        actionItems.push(
+          `<button class="action-chip" type="button" data-media-type="image" data-media-src="${escapeHtml(p.screenshot)}" data-media-title="${escapeHtml(copy.title)}">${IMAGE_SVG}<span>${escapeHtml(ui.viewScreenshot)}</span></button>`
+        );
+      }
+      extraLinks.forEach((link) => {
+        const label = typeof link.label === "string" ? link.label : link.label[lang] || link.label.zh;
+        actionItems.push(
+          `<a class="action-chip is-ext" href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${LINK_SVG}<span>${escapeHtml(label)}</span></a>`
+        );
+      });
+
+      const actionsHtml = actionItems.length
+        ? `<div class="item-actions">${actionItems.join("")}</div>`
+        : "";
+
+      const tagsHtml = (copy.tags || []).length
+        ? `<ul class="tag-list" aria-label="Focus areas">${copy.tags
+            .map((t) => `<li>${escapeHtml(t)}</li>`)
+            .join("")}</ul>`
+        : "";
+
+      return `
+        <li class="item">
+          <div class="item-card">
+            ${leftHtml}
+            <div class="item-right">
+              ${titleHtml}
+              <p class="item-desc">${escapeHtml(copy.desc)}</p>
+              ${actionsHtml}
+              ${tagsHtml}
+            </div>
+          </div>
+        </li>
+      `;
+    })
+    .join("");
+}
 
 function applyLang(lang) {
   const dict = translations[lang] || translations.zh;
@@ -183,6 +260,8 @@ function applyLang(lang) {
       el.textContent = value;
     }
   });
+
+  renderProjects(lang);
 
   const toggleBtn = document.getElementById("lang-toggle");
   if (toggleBtn) {
@@ -243,6 +322,29 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Event delegation for screenshot / video triggers
+  document.addEventListener("click", (e) => {
+    const trigger = e.target.closest("[data-media-src]");
+    if (trigger) {
+      openLightbox({
+        type: trigger.getAttribute("data-media-type"),
+        src: trigger.getAttribute("data-media-src"),
+        title: trigger.getAttribute("data-media-title"),
+      });
+      return;
+    }
+
+    if (e.target.closest("[data-close-lightbox]")) {
+      closeLightbox();
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeLightbox();
+    }
+  });
+
   const copyBtn = document.getElementById("copy-email");
   const feedback = document.getElementById("email-feedback");
   if (copyBtn && feedback) {
@@ -252,7 +354,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!email) return;
       try {
         await navigator.clipboard.writeText(email);
-        feedback.textContent = translations[currentLang].copied;
+        feedback.textContent = translations[currentLang].ui.copied;
         clearTimeout(timer);
         timer = setTimeout(() => {
           feedback.textContent = email;
