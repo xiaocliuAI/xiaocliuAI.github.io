@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="light">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chunyan Liu — AI Builder &amp; Mentor</title>
+  <title>Chunyan Liu</title>
   <meta
     name="description"
-    content="Chunyan Liu — 13+ 年算法与浏览器 AI 应用背景，独立构建者与 Mentor，聚焦 AI × 教育与 AI × 企业提效。"
+    content="Chunyan Liu — 独立构建者与 Mentor，13+ 年算法与浏览器 AI 应用背景，聚焦 AI × 教育与 AI × 企业提效。"
   />
   <meta property="og:title" content="Chunyan Liu" />
   <meta
     property="og:description"
-    content="Independent Builder &amp; Mentor · AI × Education &amp; AI × Enterprise."
+    content="Independent AI Builder &amp; Mentor · AI × Education &amp; AI × Enterprise."
   />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xiaocliuai.github.io/" />
@@ -19,337 +19,283 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Serif+SC:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="wordmark" href="#top">Chunyan Liu</a>
-
-      <nav class="nav" aria-label="Primary">
-        <a href="#work" data-i18n="nav.work">作品</a>
-        <a href="#ethos" data-i18n="nav.ethos">原则</a>
-        <a href="#contact" data-i18n="nav.contact">联系</a>
-      </nav>
-
-      <div class="controls">
-        <button id="theme-toggle" class="pill-btn" type="button" aria-label="Toggle theme">
-          <span class="theme-dot" aria-hidden="true"></span>
-          <span id="theme-label">DARK</span>
-        </button>
-        <button id="lang-toggle" class="pill-btn" type="button" aria-label="Switch language">
-          EN
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero container">
-      <div class="hero-meta reveal">
-        <span class="status-dot" aria-hidden="true"></span>
-        <span class="mono" data-i18n="hero.meta">独立构建者 · MENTOR · 13+ 年 AI 实践</span>
-      </div>
-
-      <h1 class="hero-headline reveal" data-i18n="hero.headline">
-        做真正好用的 <em>AI 小产品</em>，<br />
-        写能落地的 <em>一线实测</em>。
-      </h1>
-
-      <div class="hero-grid reveal">
-        <p class="hero-bio" data-i18n="hero.bio">
-          我是 Chunyan Liu。过去十余年在科技大厂从事算法与浏览器 AI 应用，现在作为独立构建者与引路人，长期深耕
-          <strong>AI × 教育</strong> 与 <strong>AI × 企业提效</strong>。比起宏大叙事，我更在意一件事：做出来的东西，真的人用起来顺不顺手。
+  <div class="layout">
+    <!-- Left sticky column -->
+    <header class="sidebar">
+      <div class="sidebar-top">
+        <h1 class="name"><a href="#top">Chunyan Liu</a></h1>
+        <h2 class="role" data-i18n="sidebar.role">独立构建者 · AI 应用实践者与 Mentor</h2>
+        <p class="tagline" data-i18n="sidebar.tagline">
+          聚焦 AI × 教育与 AI × 企业提效，做真正好用的小产品，写克制落地的实测分享。
         </p>
 
-        <dl class="hero-facts">
-          <div>
-            <dt class="mono" data-i18n="hero.facts.focusLabel">FOCUS</dt>
-            <dd data-i18n="hero.facts.focusValue">AI × 教育 / 企业 Agent 工作流</dd>
-          </div>
-          <div>
-            <dt class="mono" data-i18n="hero.facts.writingLabel">WRITING</dt>
-            <dd data-i18n="hero.facts.writingValue">师姐带你玩儿AI</dd>
-          </div>
-          <div>
-            <dt class="mono" data-i18n="hero.facts.linksLabel">ELSEWHERE</dt>
-            <dd class="hero-inline-links">
-              <a href="https://github.com/xiaocliuAI" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-              <span aria-hidden="true">·</span>
-              <a href="#contact" data-i18n="hero.facts.emailLink">发邮件</a>
-            </dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <section id="work" class="section container" aria-labelledby="work-heading">
-      <div class="section-header reveal">
-        <span class="mono section-index">01 / WORK</span>
-        <div class="section-header-main">
-          <h2 id="work-heading" class="section-title" data-i18n="work.heading">代表作品与实践</h2>
-          <p class="section-sub" data-i18n="work.sub">从真实场景长出来的产品、开源工具与内容体系</p>
-        </div>
+        <nav class="nav" aria-label="In-page jump links">
+          <ul>
+            <li>
+              <a class="nav-link active" href="#about" data-section="about">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-text" data-i18n="nav.about">关于</span>
+              </a>
+            </li>
+            <li>
+              <a class="nav-link" href="#projects" data-section="projects">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-text" data-i18n="nav.projects">作品与实践</span>
+              </a>
+            </li>
+            <li>
+              <a class="nav-link" href="#principles" data-section="principles">
+                <span class="nav-indicator" aria-hidden="true"></span>
+                <span class="nav-text" data-i18n="nav.principles">做事原则</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
       </div>
 
-      <div class="featured-grid">
-        <article class="project-card project-featured reveal">
-          <div class="visual-stage stage-errorbook" aria-hidden="true">
-            <!-- 后续放真实截图时，直接替换内部为 <img src="./assets/errorbook.png" alt="鸭叽 AI 错题本" /> -->
-            <div class="mock-sheet">
-              <div class="mock-sheet-top">
-                <span class="mono">YAJI · ERRORBOOK</span>
-                <span class="mock-badge">MATH · GRADE 3</span>
-              </div>
-              <div class="mock-geo">
-                <svg viewBox="0 0 180 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <line x1="22" y1="56" x2="152" y2="56" stroke="currentColor" stroke-width="1.4" opacity="0.7" />
-                  <line x1="22" y1="56" x2="112" y2="16" stroke="currentColor" stroke-width="1.4" opacity="0.9" />
-                  <path d="M56 56 A34 34 0 0 0 52.8 42.3" stroke="var(--accent)" stroke-width="1.6" />
-                  <circle cx="22" cy="56" r="2.5" fill="currentColor" />
-                  <text x="64" y="49" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="9">24°</text>
-                </svg>
-              </div>
-              <div class="mock-lines">
-                <span class="mock-line w-80"></span>
-                <span class="mock-line w-55"></span>
-              </div>
-              <div class="mock-sheet-foot">
-                <span class="mono">3 SIMILAR PROBLEMS</span>
-                <span class="mock-pill">PRINT PDF</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-body">
-            <div class="project-top">
-              <span class="mono project-kicker" data-i18n="work.items.errorbook.tag">AI × 教育 · WEB / 微信小程序</span>
-              <span class="mono project-status" data-i18n="work.items.errorbook.status">持续迭代</span>
-            </div>
-            <h3 class="project-title" data-i18n="work.items.errorbook.name">鸭叽 AI 错题本</h3>
-            <p class="project-desc" data-i18n="work.items.errorbook.desc">
-              面向家长和孩子的 AI 作业批改与错题整理工具。把拍照核对、题图整理、举一反三到一键打印练习卷串成一条低摩擦流程，让复习真正省心。
-            </p>
-          </div>
-        </article>
-
-        <article class="project-card project-featured reveal">
-          <div class="visual-stage stage-anchor" aria-hidden="true">
-            <!-- 后续放真实截图时，直接替换内部为 <img src="./assets/anchor.png" alt="Anchor macOS" /> -->
-            <div class="mock-macos">
-              <div class="mock-macos-bar">
-                <span></span><span></span><span></span>
-                <em class="mono">Anchor · Focus</em>
-              </div>
-              <div class="mock-anchor-core">
-                <div class="anchor-ring">
-                  <span class="mono anchor-time">24:18</span>
-                  <span class="anchor-sub">WINDOW LOCKED</span>
-                </div>
-              </div>
-              <div class="mock-anchor-foot mono">
-                <span>⌘ ⇧ L</span>
-                <span>CALM EXIT READY</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-body">
-            <div class="project-top">
-              <span class="mono project-kicker" data-i18n="work.items.anchor.tag">效率工具 · MACOS</span>
-              <span class="mono project-status" data-i18n="work.items.anchor.status">桌面应用</span>
-            </div>
-            <h3 class="project-title" data-i18n="work.items.anchor.name">Anchor</h3>
-            <p class="project-desc" data-i18n="work.items.anchor.desc">
-              轻量、人性化的 macOS 窗口级专注保护工具。通过菜单栏与全局快捷键锁定当前工作窗口，挡住多窗口切换的注意力碎片化，也保留突发状况下的优雅退出。
-            </p>
-          </div>
-        </article>
-      </div>
-
-      <div class="secondary-grid">
-        <article class="project-card reveal">
-          <div class="visual-stage stage-compact stage-adt" aria-hidden="true">
-            <div class="mock-pipeline mono">
-              <div class="pipe-row">
-                <span class="pipe-node active">01 DISCOVER</span>
-                <span class="pipe-arrow">→</span>
-                <span class="pipe-node active">02 SCORE</span>
-                <span class="pipe-arrow">→</span>
-                <span class="pipe-node">03 VERIFY</span>
-              </div>
-              <div class="pipe-bar">
-                <span style="width: 72%"></span>
-              </div>
-              <div class="pipe-meta">
-                <span>HUMAN REVIEW GATE</span>
-                <span>EN OUTREACH</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-body">
-            <div class="project-top">
-              <span class="mono project-kicker" data-i18n="work.items.adt.tag">AI × 企业提效 · CRM 流水线</span>
-              <span class="mono project-status" data-i18n="work.items.adt.status">生产使用中</span>
-            </div>
-            <h3 class="project-title" data-i18n="work.items.adt.name">ADT 海外获客与跟进 CRM</h3>
-            <p class="project-desc" data-i18n="work.items.adt.desc">
-              面向 B2B 制造出海场景的智能获客与邮件跟进系统。串联线索发现、相关性打分、多源邮箱核验、个性化英文开发信与跟进看板，坚持发信前人审。
-            </p>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="visual-stage stage-compact stage-editorial" aria-hidden="true">
-            <div class="mock-editorial">
-              <span class="mono ed-label">FIELD NOTES · 03 PILLARS</span>
-              <div class="ed-title">Hands-on over hype.</div>
-              <div class="ed-tags mono">
-                <span>BENCHMARK</span>
-                <span>DECISION</span>
-                <span>WORKFLOW</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-body">
-            <div class="project-top">
-              <span class="mono project-kicker" data-i18n="work.items.shijie.tag">内容与实测 · 小红书 / 公众号</span>
-              <span class="mono project-status" data-i18n="work.items.shijie.status">持续更新</span>
-            </div>
-            <h3 class="project-title" data-i18n="work.items.shijie.name">师姐带你玩儿AI</h3>
-            <p class="project-desc" data-i18n="work.items.shijie.desc">
-              写给想用好 AI 的聪明外行的实战专栏。不贩卖焦虑，专注三件事：一手实测对比、排雷选型指南，以及能直接照着跑的落地工作流。
-            </p>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="visual-stage stage-compact stage-terminal" aria-hidden="true">
-            <div class="mock-term mono">
-              <div class="term-line"><span class="term-prompt">$</span> skill load naval-advisor</div>
-              <div class="term-line dim">→ leverage · specific knowledge</div>
-              <div class="term-line dim">→ silent during routine coding</div>
-            </div>
-          </div>
-
-          <div class="project-body">
-            <div class="project-top">
-              <span class="mono project-kicker" data-i18n="work.items.naval.tag">开源 SKILL · 跨 AGENT</span>
-              <a
-                class="mono project-ext"
-                href="https://github.com/xiaocliuAI/naval-skill"
-                target="_blank"
-                rel="noopener noreferrer"
-              >GITHUB ↗</a>
-            </div>
-            <h3 class="project-title" data-i18n="work.items.naval.name">naval-advisor</h3>
-            <p class="project-desc" data-i18n="work.items.naval.desc">
-              把《纳瓦尔宝典》思维模型封装为跨平台 AI Agent Skill，用于职业与方向取舍时的冷静校准；在日常写代码和事务性工作中自动保持静默。
-            </p>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="visual-stage stage-compact stage-kb" aria-hidden="true">
-            <div class="mock-kb mono">
-              <div class="kb-nodes">
-                <span class="kb-box">DRIVE / CHAT</span>
-                <span class="kb-line"></span>
-                <span class="kb-box accent">KB + ACL</span>
-                <span class="kb-line"></span>
-                <span class="kb-box">MCP / BOT</span>
-              </div>
-              <div class="kb-foot">PERMISSION-AWARE · CONTINUOUS SYNC</div>
-            </div>
-          </div>
-
-          <div class="project-body">
-            <div class="project-top">
-              <span class="mono project-kicker" data-i18n="work.items.enterprise.tag">AI × 企业提效 · 架构与落地</span>
-              <span class="mono project-status" data-i18n="work.items.enterprise.status">实践中</span>
-            </div>
-            <h3 class="project-title" data-i18n="work.items.enterprise.name">企业 AI 知识库与 Agent 实践</h3>
-            <p class="project-desc" data-i18n="work.items.enterprise.desc">
-              探索真实企业环境下的知识库与对话助手落地：打通微盘与群聊资料的权限控制、版本持续更新及办公文档协作，并用可扩展的 Skill / MCP 架构接入业务流。
-            </p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="ethos" class="section container" aria-labelledby="ethos-heading">
-      <div class="section-header reveal">
-        <span class="mono section-index">02 / ETHOS</span>
-        <div class="section-header-main">
-          <h2 id="ethos-heading" class="section-title" data-i18n="ethos.heading">做事原则</h2>
-        </div>
-      </div>
-
-      <ol class="ethos-list">
-        <li class="ethos-item reveal">
-          <span class="mono ethos-num">01</span>
-          <h3 class="ethos-title" data-i18n="ethos.p1.title">真有用，少自嗨</h3>
-          <p class="ethos-desc" data-i18n="ethos.p1.desc">
-            产品和内容都从真实场景出发。工具要简单直接、一看就懂，不为“看起来完整”堆砌功能。
-          </p>
-        </li>
-        <li class="ethos-item reveal">
-          <span class="mono ethos-num">02</span>
-          <h3 class="ethos-title" data-i18n="ethos.p2.title">模型是一等变量</h3>
-          <p class="ethos-desc" data-i18n="ethos.p2.desc">
-            评估任何 AI 方案，先实测底层模型的能力边界，再决定工程封装的厚度，用端到端结果验收。
-          </p>
-        </li>
-        <li class="ethos-item reveal">
-          <span class="mono ethos-num">03</span>
-          <h3 class="ethos-title" data-i18n="ethos.p3.title">亲手做，说人话</h3>
-          <p class="ethos-desc" data-i18n="ethos.p3.desc">
-            把一线踩过的坑和跑通的做法克制地讲清楚，让真正想用好 AI 的人少走弯路。
-          </p>
-        </li>
-      </ol>
-    </section>
-
-    <section id="contact" class="section section-contact container" aria-labelledby="contact-heading">
-      <div class="contact-card reveal">
-        <span class="mono section-index">03 / CONTACT</span>
-        <h2 id="contact-heading" class="contact-headline" data-i18n="contact.headline">
-          如果你也在做 AI 教育或企业提效，<br />欢迎写信聊聊。
-        </h2>
-
-        <div class="contact-actions">
-          <a class="contact-email" href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>
-          <div class="contact-btns">
-            <button
-              id="copy-email"
-              class="btn-outline"
-              type="button"
-              data-email="xiaocliu007@outlook.com"
-              data-i18n="contact.copy"
-            >复制邮箱</button>
+      <div class="sidebar-bottom">
+        <ul class="social-list" aria-label="Social and contact">
+          <li>
             <a
-              class="btn-outline"
+              class="icon-link"
               href="https://github.com/xiaocliuAI"
               target="_blank"
               rel="noopener noreferrer"
-            >GitHub ↗</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+              aria-label="GitHub"
+              title="GitHub"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <button
+              id="copy-email"
+              class="icon-link email-trigger"
+              type="button"
+              data-email="xiaocliu007@outlook.com"
+              aria-label="Copy email address"
+              title="xiaocliu007@outlook.com"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+              <span class="email-text" id="email-feedback">xiaocliu007@outlook.com</span>
+            </button>
+          </li>
+        </ul>
 
-  <footer class="footer container">
-    <span class="mono">© <span id="year">2026</span> CHUNYAN LIU</span>
-    <span class="mono" data-i18n="footer.note">BUILT STATIC · HOSTED ON GITHUB PAGES</span>
-  </footer>
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">
+          EN
+        </button>
+      </div>
+    </header>
+
+    <!-- Right scrollable column -->
+    <main id="top" class="content">
+      <!-- About -->
+      <section id="about" class="section" aria-label="About">
+        <div class="mobile-section-heading">
+          <h2 data-i18n="nav.about">关于</h2>
+        </div>
+
+        <div class="prose">
+          <p data-i18n="about.p1">
+            我是一名拥有 <strong>13+ 年科技大厂经验</strong>的算法与浏览器 AI 应用从业者。过去十多年里，我一直在把前沿模型能力变成用户顺手可用的产品体验；现在，我以<strong>独立构建者与 Mentor</strong> 的身份，把精力聚焦在两个自己最在意、也最能产生真实价值的方向：<strong>AI × 教育</strong> 与 <strong>AI × 企业提效</strong>。
+          </p>
+          <p data-i18n="about.p2">
+            比起追逐热闹的概念，我更习惯从身边的真实痛点出发亲手做工具——比如帮家长和孩子把作业批改、错题整理到打印练习卷串成顺手流程的<strong>鸭叽 AI 错题本</strong>，帮自己在多窗口切换间守住注意力的 macOS 小工具 <strong>Anchor</strong>，以及在真实制造出海业务中跑起来的 <strong>ADT 获客与跟进 CRM</strong>。
+          </p>
+          <p data-i18n="about.p3">
+            工作之余，我也在运营内容专栏<strong>「师姐带你玩儿AI」</strong>，用克制、说人话的方式记录一手模型实测、避坑选型和可照搬的工作流。空闲时喜欢运动、阅读和写反思笔记，保持清醒与松弛。
+          </p>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section" aria-label="Selected projects">
+        <div class="mobile-section-heading">
+          <h2 data-i18n="nav.projects">作品与实践</h2>
+        </div>
+
+        <ol class="item-list">
+          <li class="item">
+            <div class="item-card">
+              <div class="item-left" data-i18n="projects.errorbook.meta">AI × 教育</div>
+              <div class="item-right">
+                <h3 class="item-title" data-i18n="projects.errorbook.title">鸭叽 AI 错题本</h3>
+                <p class="item-desc" data-i18n="projects.errorbook.desc">
+                  面向家长与孩子的 AI 作业批改和错题整理工具。把拍照核对、题图裁剪重塑、举一反三到一键打印练习卷串成一条低摩擦流程，去掉多余概念，让复习真正省心。
+                </p>
+                <ul class="tag-list" aria-label="Focus areas">
+                  <li>Web</li>
+                  <li data-i18n="projects.errorbook.t2">微信小程序</li>
+                  <li>AI Vision</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="item">
+            <div class="item-card">
+              <div class="item-left" data-i18n="projects.anchor.meta">桌面工具</div>
+              <div class="item-right">
+                <h3 class="item-title" data-i18n="projects.anchor.title">Anchor · macOS 窗口专注保护</h3>
+                <p class="item-desc" data-i18n="projects.anchor.desc">
+                  轻量、人性化的窗口级专注保护工具。通过菜单栏与全局快捷键锁定当前工作窗口，挡住多窗口来回切换带来的注意力碎片化，同时为突发事项保留随时优雅退出的余地。
+                </p>
+                <ul class="tag-list" aria-label="Focus areas">
+                  <li>macOS</li>
+                  <li>Menu Bar</li>
+                  <li data-i18n="projects.anchor.t3">专注保护</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="item">
+            <div class="item-card">
+              <div class="item-left" data-i18n="projects.adt.meta">B2B 出海</div>
+              <div class="item-right">
+                <h3 class="item-title" data-i18n="projects.adt.title">ADT 海外获客与跟进 CRM</h3>
+                <p class="item-desc" data-i18n="projects.adt.desc">
+                  服务制造出海团队的智能获客与邮件跟进系统。将海外线索发现、相关性打分、多源邮箱核验、个性化英文开发信生成与跟进看板串成可控流水线，坚持发信前人审与端到端可追溯。
+                </p>
+                <ul class="tag-list" aria-label="Focus areas">
+                  <li>Lead-Gen</li>
+                  <li>Email CRM</li>
+                  <li>Human-in-the-Loop</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="item">
+            <div class="item-card">
+              <div class="item-left" data-i18n="projects.shijie.meta">内容与实测</div>
+              <div class="item-right">
+                <h3 class="item-title" data-i18n="projects.shijie.title">师姐带你玩儿AI</h3>
+                <p class="item-desc" data-i18n="projects.shijie.desc">
+                  写给想用好 AI 的聪明外行的实战内容体系。不贩卖焦虑，只围绕三件事展开：一手模型实测对比、排雷与选型指南，以及可以直接照着跑的落地工作流。
+                </p>
+                <ul class="tag-list" aria-label="Focus areas">
+                  <li data-i18n="projects.shijie.t1">小红书</li>
+                  <li data-i18n="projects.shijie.t2">公众号</li>
+                  <li data-i18n="projects.shijie.t3">一线实测</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="item">
+            <a
+              class="item-card item-link"
+              href="https://github.com/xiaocliuAI/naval-skill"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="item-left" data-i18n="projects.naval.meta">开源 Skill</div>
+              <div class="item-right">
+                <h3 class="item-title">
+                  <span data-i18n="projects.naval.title">naval-advisor</span>
+                  <svg class="arrow-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" />
+                  </svg>
+                </h3>
+                <p class="item-desc" data-i18n="projects.naval.desc">
+                  将《纳瓦尔宝典》思维模型封装为跨平台 AI Agent Skill，作为职业选择、项目取舍与个人决策时的冷静校准器；日常写代码与处理事务时自动保持静默。
+                </p>
+                <ul class="tag-list" aria-label="Focus areas">
+                  <li>Open Source</li>
+                  <li>Agent Skill</li>
+                  <li>Mental Models</li>
+                </ul>
+              </div>
+            </a>
+          </li>
+
+          <li class="item">
+            <div class="item-card">
+              <div class="item-left" data-i18n="projects.enterprise.meta">企业实践</div>
+              <div class="item-right">
+                <h3 class="item-title" data-i18n="projects.enterprise.title">企业 AI 知识库与 Agent 架构实践</h3>
+                <p class="item-desc" data-i18n="projects.enterprise.desc">
+                  面向真实企业环境的知识库与对话助手落地探索：处理微盘与群聊资料的权限边界、版本持续更新以及常见办公文档协作，并用可扩展的 Skill / MCP 架构接入日常工作流。
+                </p>
+                <ul class="tag-list" aria-label="Focus areas">
+                  <li>Knowledge Base</li>
+                  <li>MCP / Skills</li>
+                  <li>Workflow</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Principles -->
+      <section id="principles" class="section" aria-label="Principles">
+        <div class="mobile-section-heading">
+          <h2 data-i18n="nav.principles">做事原则</h2>
+        </div>
+
+        <ol class="item-list">
+          <li class="item">
+            <div class="item-card">
+              <div class="item-left" data-i18n="principles.p1.meta">原则 01</div>
+              <div class="item-right">
+                <h3 class="item-title" data-i18n="principles.p1.title">真有用，少自嗨</h3>
+                <p class="item-desc" data-i18n="principles.p1.desc">
+                  所有产品和内容都从真实使用场景出发。工具要简单直接、一看就懂，拒绝为了“看起来完整”而堆砌功能。
+                </p>
+              </div>
+            </div>
+          </li>
+
+          <li class="item">
+            <div class="item-card">
+              <div class="item-left" data-i18n="principles.p2.meta">原则 02</div>
+              <div class="item-right">
+                <h3 class="item-title" data-i18n="principles.p2.title">把底层模型当一等变量</h3>
+                <p class="item-desc" data-i18n="principles.p2.desc">
+                  评估任何 AI 方案，先实测底层模型的能力边界，再决定工程封装的厚度，用真实端到端结果验收。
+                </p>
+              </div>
+            </div>
+          </li>
+
+          <li class="item">
+            <div class="item-card">
+              <div class="item-left" data-i18n="principles.p3.meta">原则 03</div>
+              <div class="item-right">
+                <h3 class="item-title" data-i18n="principles.p3.title">亲手做，说人话</h3>
+                <p class="item-desc" data-i18n="principles.p3.desc">
+                  把一线踩过的坑和跑通的方法克制地讲清楚，让真正想用好 AI 的人少走弯路。
+                </p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <footer class="footer">
+        <p data-i18n="footer.note">
+          如果你在做 AI 教育、企业提效，或想就以上项目交流合作，欢迎直接写信到
+          <a href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>。本站以纯静态方式托管于 GitHub Pages。
+        </p>
+      </footer>
+    </main>
+  </div>
 
   <script src="./script.js"></script>
 </body>
