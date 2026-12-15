@@ -2,14 +2,13 @@ const translations = {
   zh: {
     title: "Chunyan Liu",
     sidebar: {
-      role: "Principal Applied Scientist · 独立构建者与 Mentor",
-      tagline: "微软 13 年 AI 产品与算法经验；聚焦 AI × 教育与 AI × 企业提效，做真正好用的小产品。",
+      role: "Principal Applied Scientist · Microsoft Edge",
+      tagline: "13 年消费级 AI 产品与算法研发，专注大模型 Agent、搜索与推荐；工作之外亲手构建 AI × 教育与企业提效工具。",
     },
     nav: {
       about: "关于",
       experience: "经历",
       projects: "作品与实践",
-      principles: "做事原则",
     },
     experience: {
       viewResume: "查看完整简历",
@@ -17,53 +16,36 @@ const translations = {
         {
           period: "2022 — 至今",
           title: "Principal Applied Scientist, Tech Lead · Microsoft Edge",
-          desc: "主导 Edge AI 搜索上下文理解（Groundedness +5.5、Factual Accuracy +3.5、冗余搜索调用 34% → 8%）、LLM 任务续接 Agent（Edge Journeys）从设计到全球 GA，以及日均 7000 万请求的 Site & App Index 平台建设。",
+          desc: "带队负责 Edge 上下文 AI 搜索（Groundedness +5.5、Factual Accuracy +3.5、冗余网页搜索调用由 34% 降至 8%）、LLM 任务续接 Agent（Edge Journeys）从架构设计到全球 GA，以及日均 7,000 万请求的 Site & App Index 平台。",
           tags: ["LLM Agents", "AI Search", "Evaluation", "Azure"],
         },
         {
           period: "2020 — 2022",
           title: "Applied Scientist · MSN News & Feeds",
-          desc: "从零搭建 MSN 信息流负反馈建模体系（近实时处理、训练数据与离在线评测），全球上线「隐藏话题」与强化降权算法，显著降低用户负反馈投诉。",
+          desc: "从零构建 MSN 信息流负反馈建模体系（近实时处理、样本构建与离在线评测），全球上线「隐藏话题」与融合主题/Embedding 的强化降权模型，显著降低用户负反馈投诉。",
           tags: ["Recommendation", "Ranking", "A/B Testing"],
         },
         {
           period: "2015 — 2020",
           title: "Applied Scientist · 微软小冰（XiaoIce）计算机视觉",
-          desc: "端到端主导小冰个性化颜值测评并成为高流量爆款；构建 13 万+ 人物识别知识图谱索引，上线实时相机人脸识别/质量评估与端侧 MobileNet 模型，并支持微信短视频配文及日本 Rinna 宠物识别。",
+          desc: "端到端主导小冰个性化颜值测评并成为高流量标杆功能；构建 13 万+ 关联知识图谱的人物识别索引，落地实时相机人脸识别/质量模型与端侧 MobileNet，并交付微信短视频配文及日本 Rinna 宠物识别。",
           tags: ["Computer Vision", "CNNs", "MobileNet", "Face Recognition"],
         },
         {
           period: "2013 — 2015",
           title: "Applied Scientist · Bing Search（中日韩市场）",
-          desc: "搭建 CJK 市场直达答案触发流水线（别名打分、自动触发与反馈闭环），提升中国区答案收益 1.35%，并推动日本与韩国搜索排序与触发落地。",
+          desc: "搭建中日韩市场直达答案触发流水线（别名打分、自动触发与反馈闭环），提升中国区答案收益 1.35%，推进日本网页后触发上线，并将图片与视频排序模型移植至韩国市场。",
           tags: ["Search", "Learning to Rank", "Answer Triggering"],
         },
       ],
     },
     about: {
-      p1: "我是一名拥有 <strong>13+ 年科技大厂经验</strong>的算法与浏览器 AI 应用从业者。过去十多年里，我一直在把前沿模型能力变成用户顺手可用的产品体验；现在，我以<strong>独立构建者与 Mentor</strong> 的身份，把精力聚焦在两个自己最在意、也最能产生真实价值的方向：<strong>AI × 教育</strong> 与 <strong>AI × 企业提效</strong>。",
-      p2: "比起追逐热闹的概念，我更习惯从身边的真实痛点出发亲手做工具——比如帮家长和孩子把作业批改、错题整理到打印练习卷串成顺手流程的<strong>鸭叽 AI 错题本</strong>，帮自己在多窗口切换间守住注意力的 macOS 小工具 <strong>Anchor</strong>，以及在真实制造出海业务中跑起来的 <strong>ADT 获客与跟进 CRM</strong>。",
-      p3: "工作之余，我也在运营内容专栏<strong>「师姐带你玩儿AI」</strong>，用克制、说人话的方式记录一手模型实测、避坑选型和可照搬的工作流。空闲时喜欢运动、阅读和写反思笔记，保持清醒与松弛。",
-    },
-    principles: {
-      p1: {
-        meta: "原则 01",
-        title: "真有用，少自嗨",
-        desc: "所有产品和内容都从真实使用场景出发。工具要简单直接、一看就懂，拒绝为了“看起来完整”而堆砌功能。",
-      },
-      p2: {
-        meta: "原则 02",
-        title: "把底层模型当一等变量",
-        desc: "评估任何 AI 方案，先实测底层模型的能力边界，再决定工程封装的厚度，用真实端到端结果验收。",
-      },
-      p3: {
-        meta: "原则 03",
-        title: "亲手做，说人话",
-        desc: "把一线踩过的坑和跑通的方法克制地讲清楚，让真正想用好 AI 的人少走弯路。",
-      },
+      p1: "我在<strong>微软</strong>从事应用 AI 研发已有 <strong>13 年</strong>，先后参与和主导了 <strong>Bing 搜索、微软小冰、MSN 信息流与 Microsoft Edge</strong> 的多代核心产品。目前作为 <strong>Principal Applied Scientist &amp; Tech Lead</strong>，带队负责 Edge 中的上下文感知 AI 搜索与 LLM 任务续接 Agent，关注如何把底层模型能力扎实变成亿级用户顺手可用的体验。",
+      p2: "工作之外，我保持亲手造工具的习惯，主要探索两个真实场景：<strong>AI × 教育</strong> 与 <strong>AI × 企业提效</strong>。无论是产品还是工程架构，我都更看重一件事——先实测底层模型的能力边界，用最克制的交互把端到端流程真正跑通，不为“看起来完整”堆砌功能。",
+      p3: "与此同时，我也在维护内容专栏<strong>「师姐带你玩儿AI」</strong>，用平实、可验证的方式分享一线模型对比、工具选型与能直接复用的工作流，希望能帮真正想用好 AI 的人少走弯路。",
     },
     footer: {
-      note: '如果你在做 AI 教育、企业提效，或想就以上项目交流合作，欢迎直接写信到 <a href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>。本站以纯静态方式托管于 GitHub Pages。',
+      note: '如果你在探索 AI 教育、企业 Agent 工作流，或想就以上项目交流，欢迎写信至 <a href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>。',
     },
     ui: {
       copied: "已复制邮箱",
@@ -74,14 +56,13 @@ const translations = {
   en: {
     title: "Chunyan Liu",
     sidebar: {
-      role: "Principal Applied Scientist · Independent Builder & Mentor",
-      tagline: "13 years at Microsoft shipping consumer AI products; now building practical tools for AI × Education & Enterprise.",
+      role: "Principal Applied Scientist · Microsoft Edge",
+      tagline: "13 years building consumer AI products at Microsoft across LLMs, search, and vision; building practical AI tools for education and enterprise on the side.",
     },
     nav: {
       about: "About",
       experience: "Experience",
       projects: "Projects",
-      principles: "Principles",
     },
     experience: {
       viewResume: "View Full Résumé",
@@ -89,53 +70,36 @@ const translations = {
         {
           period: "2022 — PRESENT",
           title: "Principal Applied Scientist, Tech Lead · Microsoft Edge",
-          desc: "Tech lead for context-aware AI search in Edge (groundedness +5.5, factual accuracy +3.5, unnecessary web searches cut from 34% to 8%), Edge Journeys LLM task-continuation agent (design to GA), and the 70M-req/day Site & App Index platform.",
+          desc: "Lead context-aware AI search in Edge (groundedness +5.5, factual accuracy +3.5, unnecessary web searches cut from 34% to 8%), Edge Journeys LLM task-continuation agent from design to GA, and the 70M-req/day Site & App Index platform.",
           tags: ["LLM Agents", "AI Search", "Evaluation", "Azure"],
         },
         {
           period: "2020 — 2022",
           title: "Applied Scientist · MSN News & Feeds",
-          desc: "Built negative-feedback modeling for the MSN news feed from scratch (near-real-time processor, training data, offline/online eval), shipping topic & embedding demotion globally to cut user complaints.",
+          desc: "Built negative-feedback modeling for the MSN news feed from scratch (near-real-time processor, training data, offline/online eval), shipping topic & embedding demotion globally to resolve a large share of user complaints.",
           tags: ["Recommendation", "Ranking", "A/B Testing"],
         },
         {
           period: "2015 — 2020",
           title: "Applied Scientist · XiaoIce AI Chatbot (Computer Vision)",
-          desc: "Designed and shipped XiaoIce's personalized face-beauty feature end to end; built a 130K+ celebrity recognition index, shipped real-time face recognition and on-device MobileNet models, plus image commenting and Rinna dog recognition.",
+          desc: "Designed and shipped XiaoIce's personalized face-beauty feature end to end; built a 130K+ celebrity recognition index linked to the knowledge graph, shipped real-time camera face models and on-device MobileNet, plus image commenting and Rinna dog recognition.",
           tags: ["Computer Vision", "CNNs", "MobileNet", "Face Recognition"],
         },
         {
           period: "2013 — 2015",
           title: "Applied Scientist · Bing Search (CJK Markets)",
-          desc: "Built answer-triggering pipelines (alias scoring, auto-triggering, feedback loops) across China, Japan, and Korea; raised answer surplus by 1.35% in China and ported image/video rankers to Korea.",
+          desc: "Built answer-triggering pipelines (alias scoring, auto-triggering, feedback loops) for China, Japan, and Korea; raised answer surplus by 1.35% in China, enabled post-web triggering in Japan, and ported image/video rankers to Korea.",
           tags: ["Search", "Learning to Rank", "Answer Triggering"],
         },
       ],
     },
     about: {
-      p1: "I’m an engineer and builder with <strong>13+ years of experience</strong> working on algorithms and in-browser AI at big tech. Today I work independently as a <strong>Builder and Mentor</strong>, focusing on two areas where practical AI makes a tangible difference: <strong>AI × Education</strong> and <strong>AI × Enterprise</strong>.",
-      p2: "Instead of chasing buzzwords, I prefer building small, dependable tools around real everyday friction — including <strong>Yaji AI Errorbook</strong> for parents and kids reviewing homework, <strong>Anchor</strong> for humane window-level focus on macOS, and the <strong>ADT Lead-Gen &amp; Outreach CRM</strong> running in real B2B export workflows.",
-      p3: "Outside of building, I write <strong>Shijie Plays AI</strong>, sharing first-hand model comparisons, candid decision guides, and repeatable workflows in plain language. Off-screen, I recharge through exercise, reading, and quiet reflection.",
-    },
-    principles: {
-      p1: {
-        meta: "PRINCIPLE 01",
-        title: "Useful first",
-        desc: "Every product and piece of writing starts from a real problem. Keep tools clear and direct rather than piling on features for show.",
-      },
-      p2: {
-        meta: "PRINCIPLE 02",
-        title: "Models come first",
-        desc: "Treat underlying model capability as a first-class variable. Test its boundaries first, keep engineering lightweight, and validate end to end.",
-      },
-      p3: {
-        meta: "PRINCIPLE 03",
-        title: "Build and share plainly",
-        desc: "Share what actually worked and what broke in practice, in plain language, so others can save time and make better calls.",
-      },
+      p1: "I’ve spent <strong>13 years at Microsoft</strong> building consumer AI products across <strong>Bing, XiaoIce, MSN, and Microsoft Edge</strong>. Today, as a <strong>Principal Applied Scientist &amp; Tech Lead</strong>, I lead context-aware AI search and LLM task-continuation agents in Edge—taking model capabilities from early prototypes to global launches.",
+      p2: "Outside of my day job, I build practical tools around two problems I care about deeply: <strong>AI × Education</strong> and <strong>AI × Enterprise</strong>. Across both large-scale products and side projects, I treat underlying model capability as a first-class variable and keep interfaces quiet, direct, and end-to-end reliable.",
+      p3: "I also write <strong>Shijie Plays AI</strong>, sharing first-hand model benchmarks, candid tool selection guides, and repeatable workflows in plain language.",
     },
     footer: {
-      note: 'Working on AI in education or enterprise workflows? Feel free to write to <a href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>. Built static and hosted on GitHub Pages.',
+      note: 'Working on AI in education or enterprise workflows? Feel free to write to <a href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>.',
     },
     ui: {
       copied: "Email copied",

@@ -16,6 +16,7 @@ const RESUME_DATA = {
       achievements: "核心成果",
       experience: "工作经历",
       skills: "核心技能",
+      sideProjects: "独立产品与开源",
       education: "教育背景",
     },
     summary:
@@ -126,6 +127,12 @@ const RESUME_DATA = {
         items: "Tech Lead & DRI、跨地域协作（北京 / 雷德蒙德）、隐私与 RAI 评审、算力容量规划、工程师与实习生带教。",
       },
     ],
+    sideProjects: [
+      "<strong>鸭叽 AI 错题本</strong>（Web / 微信小程序）：面向家庭复习的 AI 作业批改、题图矢量重塑、举一反三与一键打印练习卷工具。",
+      "<strong>Anchor</strong>（macOS）：轻量窗口级专注保护工具，通过菜单栏与全局快捷键锁定当前工作窗口，并支持优雅退出。",
+      "<strong>ADT 海外获客与跟进 CRM</strong>：面向制造出海场景的线索发现、相关性打分、多源邮箱核验与人审邮件跟进流水线。",
+      "<strong>naval-advisor</strong>（开源 Skill · github.com/xiaocliuAI/naval-skill）：跨平台 AI Agent 决策校准 Skill。",
+    ],
     education: [
       {
         school: "哈尔滨工业大学（Harbin Institute of Technology）",
@@ -156,6 +163,7 @@ const RESUME_DATA = {
       achievements: "Selected Achievements",
       experience: "Professional Experience",
       skills: "Core Skills",
+      sideProjects: "Selected Independent Work & Open Source",
       education: "Education",
     },
     summary:
@@ -266,6 +274,12 @@ const RESUME_DATA = {
         category: "Leadership",
         items: "Tech lead and DRI, cross-geo partner management, privacy and RAI reviews, capacity planning, mentoring engineers and interns.",
       },
+    ],
+    sideProjects: [
+      "<strong>Yaji AI Errorbook</strong> (Web & WeChat Mini Program): AI homework review, diagram reconstruction, similar-problem practice, and printable worksheets for families.",
+      "<strong>Anchor</strong> (macOS): Lightweight window-level focus utility with menu-bar controls, global shortcuts, and a calm exit flow.",
+      "<strong>ADT Overseas Lead-Gen & Outreach CRM</strong>: End-to-end B2B lead discovery, scoring, multi-source email verification, and human-reviewed English outreach pipeline.",
+      "<strong>naval-advisor</strong> (Open-Source Skill · github.com/xiaocliuAI/naval-skill): Cross-agent decision-making Skill built on The Almanack of Naval Ravikant.",
     ],
     education: [
       {
@@ -387,6 +401,11 @@ function renderResume(lang) {
         </div>`
       )
       .join("");
+  }
+
+  const sideEl = document.getElementById("side-projects-list");
+  if (sideEl) {
+    sideEl.innerHTML = (d.sideProjects || []).map((item) => `<li>${item}</li>`).join("");
   }
 
   const eduEl = document.getElementById("edu-list");

@@ -21,14 +21,14 @@ window.PROJECTS_CONFIG = [
     zh: {
       meta: "AI × 教育",
       title: "鸭叽 AI 错题本",
-      desc: "面向家长与孩子的 AI 作业批改和错题整理工具。把拍照核对、题图裁剪重塑、举一反三到一键打印练习卷串成一条低摩擦流程，去掉多余概念，让复习真正省心。",
-      tags: ["Web", "微信小程序", "AI Vision"],
+      desc: "面向家庭复习场景的 AI 作业批改与错题整理工具（Web + 微信小程序）。串联拍照核对、题图去手写与矢量重塑、举一反三到一键打印练习卷，降低家长和孩子的日常整理成本。",
+      tags: ["Web", "微信小程序", "Multimodal AI"],
     },
     en: {
       meta: "AI × EDUCATION",
       title: "Yaji AI Errorbook",
-      desc: "An AI homework review and mistake-tracking tool for parents and kids. Connects photo capture, problem cleanup, similar-problem practice, and printable review sheets into one calm, low-friction workflow.",
-      tags: ["Web", "WeChat Mini Program", "AI Vision"],
+      desc: "An AI homework review and mistake-tracking tool (Web & WeChat Mini Program) for families. Connects photo capture, diagram cleanup and reconstruction, similar-problem practice, and one-click printable worksheets.",
+      tags: ["Web", "WeChat Mini Program", "Multimodal AI"],
     },
   },
   {
@@ -63,14 +63,14 @@ window.PROJECTS_CONFIG = [
     zh: {
       meta: "B2B 出海",
       title: "ADT 海外获客与跟进 CRM",
-      desc: "服务制造出海团队的智能获客与邮件跟进系统。将海外线索发现、相关性打分、多源邮箱核验、个性化英文开发信生成与跟进看板串成可控流水线，坚持发信前人审与端到端可追溯。",
-      tags: ["Lead-Gen", "Email CRM", "Human-in-the-Loop"],
+      desc: "面向 B2B 制造出海团队的智能获客与邮件跟进系统。基于分阶段评估流水线串联线索发现、相关性打分、多源邮箱核验、个性化英文开发信生成与跟进看板，坚持发信前人审与端到端可追溯。",
+      tags: ["Lead-Gen Pipeline", "Email CRM", "Human-in-the-Loop"],
     },
     en: {
       meta: "B2B EXPORT",
       title: "ADT Overseas Lead-Gen & Outreach CRM",
-      desc: "An AI-assisted B2B lead generation and outreach CRM for industrial export teams. Connects discovery, relevance scoring, multi-source email verification, English outreach, and follow-up tracking with human review.",
-      tags: ["Lead-Gen", "Email CRM", "Human-in-the-Loop"],
+      desc: "An AI-assisted B2B lead-generation and outreach CRM for industrial export teams. Connects lead discovery, relevance scoring, multi-source email verification, personalized English outreach, and follow-up tracking with human-in-the-loop review.",
+      tags: ["Lead-Gen Pipeline", "Email CRM", "Human-in-the-Loop"],
     },
   },
   {
@@ -86,13 +86,13 @@ window.PROJECTS_CONFIG = [
     zh: {
       meta: "内容与实测",
       title: "师姐带你玩儿AI",
-      desc: "写给想用好 AI 的聪明外行的实战内容体系。不贩卖焦虑，只围绕三件事展开：一手模型实测对比、排雷与选型指南，以及可以直接照着跑的落地工作流。",
+      desc: "面向非技术与跨界实践者的 AI 实战专栏。聚焦一手模型实测对比、工具排雷选型与可直接复用的落地工作流，力求克制、可验证、说人话。",
       tags: ["小红书", "公众号", "一线实测"],
     },
     en: {
       meta: "WRITING",
       title: "Shijie Plays AI",
-      desc: "Practical AI field notes for sharp non-specialists who want results without noise. Built around three pillars: first-hand model benchmarks, candid decision guides, and copy-ready workflows.",
+      desc: "Practical AI field notes for non-specialists and cross-disciplinary builders. Focused on first-hand model benchmarks, candid tool selection guides, and repeatable workflows.",
       tags: ["Xiaohongshu", "WeChat", "Field Notes"],
     },
   },
