@@ -14,17 +14,17 @@
 }
 
 [data-theme="light"] {
-  --bg: #f4f5f7;
+  --bg: #f3f3f0;
   --sheet-bg: #ffffff;
-  --surface: #f8fafc;
-  --text-bright: #0f172a;
-  --text: #334155;
-  --text-muted: #64748b;
-  --border: #e2e8f0;
-  --border-subtle: #f1f5f9;
-  --accent: #0f766e;
-  --accent-bg: rgba(15, 118, 110, 0.08);
-  --toolbar-bg: rgba(244, 245, 247, 0.88);
+  --surface: #fafaf8;
+  --text-bright: #0a0a0a;
+  --text: #404040;
+  --text-muted: #737373;
+  --border: #e5e5e2;
+  --border-subtle: #efefec;
+  --accent: #1b4dff;
+  --accent-bg: rgba(27, 77, 255, 0.07);
+  --toolbar-bg: rgba(255, 255, 255, 0.9);
 }
 
 *,
@@ -194,10 +194,11 @@ button:focus-visible {
 
 .resume-name {
   margin: 0;
-  font-size: 38px;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.15;
+  font-family: "Instrument Serif", "Noto Serif SC", Georgia, serif;
+  font-size: 46px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
   color: var(--text-bright);
 }
 

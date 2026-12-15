@@ -6,7 +6,7 @@
   <title>Chunyan Liu</title>
   <meta
     name="description"
-    content="Chunyan Liu — Principal Applied Scientist at Microsoft Edge, 13 years in consumer AI products across LLMs, search, recommendation, and computer vision."
+    content="Chunyan Liu — Principal Applied Scientist at Microsoft Edge. 13 years building consumer AI across LLMs, search, recommendation, and computer vision."
   />
   <meta property="og:title" content="Chunyan Liu" />
   <meta
@@ -19,169 +19,195 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="ambient-glow" aria-hidden="true"></div>
-  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+  <!-- Architectural Masthead -->
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Chunyan Liu</span>
+      </a>
 
-  <div class="layout">
-    <!-- Left sticky column -->
-    <header class="sidebar">
-      <div class="sidebar-top">
-        <p class="eyebrow" data-i18n="sidebar.location">Beijing · Microsoft · Applied AI</p>
-        <h1 class="name"><a href="#top">Chunyan Liu</a></h1>
-        <h2 class="role" data-i18n="sidebar.role">Principal Applied Scientist · Microsoft Edge</h2>
-        <p class="tagline" data-i18n="sidebar.tagline">
-          13 年消费级 AI 产品与算法研发，专注大模型 Agent、搜索与推荐；工作之外亲手构建 AI × 教育与企业提效工具。
-        </p>
+      <nav class="mast-nav" aria-label="Primary">
+        <a href="#work" data-i18n="nav.work">作品</a>
+        <a href="#experience" data-i18n="nav.experience">经历</a>
+        <a href="#about" data-i18n="nav.about">关于</a>
+        <a href="./resume.html" data-i18n="nav.resume">简历 ↗</a>
+      </nav>
 
-        <nav class="nav" aria-label="In-page jump links">
-          <ul>
-            <li>
-              <a class="nav-link active" href="#about" data-section="about">
-                <span class="nav-indicator" aria-hidden="true"></span>
-                <span class="nav-text" data-i18n="nav.about">关于</span>
-              </a>
-            </li>
-            <li>
-              <a class="nav-link" href="#experience" data-section="experience">
-                <span class="nav-indicator" aria-hidden="true"></span>
-                <span class="nav-text" data-i18n="nav.experience">经历</span>
-              </a>
-            </li>
-            <li>
-              <a class="nav-link" href="#projects" data-section="projects">
-                <span class="nav-indicator" aria-hidden="true"></span>
-                <span class="nav-text" data-i18n="nav.projects">作品与实践</span>
-              </a>
-            </li>
-          </ul>
-        </nav>
+      <div class="mast-right">
+        <a
+          class="mast-ext"
+          href="https://github.com/xiaocliuAI"
+          target="_blank"
+          rel="noopener noreferrer"
+        >GitHub</a>
+        <button id="lang-toggle" class="lang-switch" type="button" aria-label="Switch language">
+          EN
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Editorial Spread -->
+    <section class="hero wrap">
+      <div class="hero-top">
+        <span class="mono hero-kicker" data-i18n="hero.kicker">BEIJING · MICROSOFT EDGE · APPLIED AI</span>
+        <span class="mono hero-year">2013 — 2026</span>
       </div>
 
-      <div class="sidebar-bottom">
-        <div class="sidebar-links">
-          <a
-            class="icon-link"
-            href="https://github.com/xiaocliuAI"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            title="GitHub"
-          >
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
-            </svg>
-            <span>GitHub</span>
-          </a>
-
-          <a class="icon-link" href="./resume.html">
-            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path fill-rule="evenodd" d="M4.5 2A1.5 1.5 0 0 0 3 3.5v13A1.5 1.5 0 0 0 4.5 18h11a1.5 1.5 0 0 0 1.5-1.5V7.621a1.5 1.5 0 0 0-.44-1.06l-4.12-4.122A1.5 1.5 0 0 0 11.378 2H4.5Zm2.25 8.5a.75.75 0 0 0 0 1.5h6.5a.75.75 0 0 0 0-1.5h-6.5Zm0 3a.75.75 0 0 0 0 1.5h4.5a.75.75 0 0 0 0-1.5h-4.5Z" clip-rule="evenodd" />
-            </svg>
-            <span data-i18n="sidebar.resume">完整简历</span>
-          </a>
+      <div class="hero-grid">
+        <div class="hero-main">
+          <h1 class="hero-display" data-i18n="hero.headline">
+            把前沿模型能力，<br />
+            做成<em>顺手好用</em>的产品。
+          </h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            微软 13 年应用 AI 研发，现任 <strong>Microsoft Edge Principal Applied Scientist &amp; Tech Lead</strong>。工作之内主导上下文 AI 搜索与 LLM 任务 Agent；工作之外，在 <strong>AI × 教育</strong> 与 <strong>AI × 企业提效</strong> 一线亲手造工具、写实测。
+          </p>
         </div>
 
-        <div class="sidebar-utility">
-          <button
-            id="copy-email"
-            class="email-pill"
-            type="button"
-            data-email="xiaocliu007@outlook.com"
-            aria-label="Copy email address"
-            title="点击复制邮箱"
-          >
-            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path d="M3 4a2 2 0 0 0-2 2v1.161l8.441 4.221a1.25 1.25 0 0 0 1.118 0L19 7.162V6a2 2 0 0 0-2-2H3Z" />
-              <path d="m19 8.839-7.77 3.885a2.75 2.75 0 0 1-2.46 0L1 8.839V14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.839Z" />
-            </svg>
-            <span id="email-feedback">xiaocliu007@outlook.com</span>
-          </button>
-
-          <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">
-            EN
-          </button>
-        </div>
+        <aside class="hero-dossier" aria-label="Profile overview">
+          <dl class="dossier-list">
+            <div class="dossier-row">
+              <dt class="mono" data-i18n="dossier.roleLabel">CURRENT</dt>
+              <dd data-i18n="dossier.roleVal">Principal Applied Scientist, Microsoft Edge</dd>
+            </div>
+            <div class="dossier-row">
+              <dt class="mono" data-i18n="dossier.stackLabel">DOMAIN</dt>
+              <dd data-i18n="dossier.stackVal">LLM Agents · AI Search · Ranking · CV</dd>
+            </div>
+            <div class="dossier-row">
+              <dt class="mono" data-i18n="dossier.sideLabel">INDEPENDENT</dt>
+              <dd data-i18n="dossier.sideVal">AI × 教育产品 · 企业 Agent · 师姐带你玩儿AI</dd>
+            </div>
+            <div class="dossier-row">
+              <dt class="mono" data-i18n="dossier.contactLabel">DIRECT</dt>
+              <dd class="dossier-actions">
+                <a class="inline-link" href="./resume.html" data-i18n="dossier.resumeLink">完整简历 ↗</a>
+                <span class="sep" aria-hidden="true">/</span>
+                <button
+                  id="copy-email"
+                  class="inline-btn"
+                  type="button"
+                  data-email="xiaocliu007@outlook.com"
+                >
+                  <span id="email-feedback">xiaocliu007@outlook.com</span>
+                </button>
+              </dd>
+            </div>
+          </dl>
+        </aside>
       </div>
-    </header>
 
-    <!-- Right scrollable column -->
-    <main id="top" class="content">
-      <!-- About -->
-      <section id="about" class="section" aria-label="About">
-        <div class="section-heading">
-          <h2 data-i18n="nav.about">关于</h2>
+      <!-- Monumental Swiss Metrics Ledger -->
+      <dl class="ledger" aria-label="Selected milestones">
+        <div class="ledger-cell">
+          <dt class="ledger-num">13<em>yrs</em></dt>
+          <dd class="ledger-label" data-i18n="metrics.m1">微软消费级 AI 研发（Bing · 小冰 · MSN · Edge）</dd>
+        </div>
+        <div class="ledger-cell">
+          <dt class="ledger-num">70<em>M</em></dt>
+          <dd class="ledger-label" data-i18n="metrics.m2">Edge Site &amp; App Index 日均请求规模</dd>
+        </div>
+        <div class="ledger-cell">
+          <dt class="ledger-num">+5.5<em>pts</em></dt>
+          <dd class="ledger-label" data-i18n="metrics.m3">上下文 AI 搜索 Groundedness 提升，冗余搜索 34% → 8%</dd>
+        </div>
+        <div class="ledger-cell">
+          <dt class="ledger-num">130<em>K+</em></dt>
+          <dd class="ledger-label" data-i18n="metrics.m4">小冰人物识别知识图谱索引与高流量 CV 落地</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Curated Works: 1 (Lead Spread) -> 2 (Featured Pair) -> 3 (Editorial Trio) -->
+    <section id="work" class="band wrap" aria-labelledby="work-heading">
+      <div class="band-head">
+        <div class="band-head-left">
+          <span class="mono band-index">01</span>
+          <h2 id="work-heading" class="band-title" data-i18n="work.heading">代表作品与实践</h2>
+        </div>
+        <p class="band-note" data-i18n="work.note">围绕真实场景亲手构建的产品、开源 Skill 与实测内容 — 点击展图可高清浏览</p>
+      </div>
+
+      <div id="projects-showcase" class="showcase"></div>
+    </section>
+
+    <!-- Experience Ledger (Microsoft 13 Years) -->
+    <section id="experience" class="band wrap" aria-labelledby="exp-heading">
+      <div class="band-head">
+        <div class="band-head-left">
+          <span class="mono band-index">02</span>
+          <h2 id="exp-heading" class="band-title" data-i18n="experience.heading">大厂履历 · Microsoft</h2>
+        </div>
+        <a class="band-cta" href="./resume.html">
+          <span data-i18n="experience.viewResume">阅读完整双语简历（支持导出 PDF）</span>
+          <span class="cta-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <ol class="exp-ledger" id="experience-list"></ol>
+    </section>
+
+    <!-- About & Perspective -->
+    <section id="about" class="band band-about wrap" aria-labelledby="about-heading">
+      <div class="about-grid">
+        <div class="about-left">
+          <span class="mono band-index">03</span>
+          <h2 id="about-heading" class="band-title" data-i18n="about.heading">关于与方法</h2>
+          <p class="about-quote" data-i18n="about.quote">
+            “先实测底层模型的能力边界，再用最克制的交互把端到端流程真正跑通。”
+          </p>
         </div>
 
-        <div class="prose">
+        <div class="about-prose">
           <p data-i18n="about.p1">
-            我在<strong>微软</strong>从事应用 AI 研发已有 <strong>13 年</strong>，先后参与和主导了 <strong>Bing 搜索、微软小冰、MSN 信息流与 Microsoft Edge</strong> 的多代核心产品。目前作为 <strong>Principal Applied Scientist &amp; Tech Lead</strong>，带队负责 Edge 中的上下文感知 AI 搜索与 LLM 任务续接 Agent，关注如何把底层模型能力扎实变成亿级用户顺手可用的体验。
+            我在<strong>微软</strong>从事应用 AI 研发已有 <strong>13 年</strong>，先后参与和主导了 <strong>Bing 搜索、微软小冰、MSN 信息流与 Microsoft Edge</strong> 的多代核心产品。目前作为 <strong>Principal Applied Scientist &amp; Tech Lead</strong>，带队负责 Edge 中的上下文感知 AI 搜索与 LLM 任务续接 Agent，关注如何把前沿模型能力扎实做成亿级用户顺手可用的体验。
           </p>
           <p data-i18n="about.p2">
-            工作之外，我保持亲手造工具的习惯，主要探索两个真实场景：<strong>AI × 教育</strong> 与 <strong>AI × 企业提效</strong>。无论是产品还是工程架构，我都更看重一件事——先实测底层模型的能力边界，用最克制的交互把端到端流程真正跑通，不为“看起来完整”堆砌功能。
+            工作之外，我保持亲手造工具的习惯，长期探索两个真实场景：<strong>AI × 教育</strong> 与 <strong>AI × 企业提效</strong>。无论是产品还是工程架构，我都习惯从真实痛点切入，拒绝为了“看起来完整”而堆砌功能。
           </p>
           <p data-i18n="about.p3">
-            与此同时，我也在维护内容专栏<strong>「师姐带你玩儿AI」</strong>，用平实、可验证的方式分享一线模型对比、工具选型与能直接复用的工作流，希望能帮真正想用好 AI 的人少走弯路。
+            与此同时，我也通过专栏<strong>「师姐带你玩儿AI」</strong>，用平实、可验证的方式分享一线模型对比、工具选型与能直接复用的工作流，希望能帮真正想用好 AI 的人少走弯路。
           </p>
         </div>
+      </div>
+    </section>
+  </main>
 
-        <!-- Editorial impact strip -->
-        <dl class="metrics-strip" aria-label="Key milestones">
-          <div class="metric-item">
-            <dt class="metric-val">13<span class="metric-unit">yrs</span></dt>
-            <dd class="metric-label" data-i18n="metrics.m1">微软应用 AI 研发</dd>
-          </div>
-          <div class="metric-item">
-            <dt class="metric-val">70M<span class="metric-unit">/day</span></dt>
-            <dd class="metric-label" data-i18n="metrics.m2">Edge 索引平台日请求</dd>
-          </div>
-          <div class="metric-item">
-            <dt class="metric-val">+5.5<span class="metric-unit">pts</span></dt>
-            <dd class="metric-label" data-i18n="metrics.m3">AI 搜索 Groundedness 提升</dd>
-          </div>
-        </dl>
-      </section>
-
-      <!-- Experience -->
-      <section id="experience" class="section" aria-label="Experience">
-        <div class="section-heading">
-          <h2 data-i18n="nav.experience">经历</h2>
-          <a class="section-sub-link" href="./resume.html">
-            <span data-i18n="experience.viewResume">查看完整简历</span>
-            <svg class="arrow-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" />
-            </svg>
-          </a>
+  <!-- Closing Architectural Footer -->
+  <footer class="site-footer wrap">
+    <div class="footer-top">
+      <div>
+        <span class="mono footer-kicker" data-i18n="footer.kicker">GET IN TOUCH</span>
+        <h2 class="footer-headline" data-i18n="footer.headline">
+          在做 AI 教育或企业 Agent？欢迎写信聊聊。
+        </h2>
+      </div>
+      <div class="footer-actions">
+        <a class="footer-email" href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com ↗</a>
+        <div class="footer-sublinks">
+          <a href="https://github.com/xiaocliuAI" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span aria-hidden="true">·</span>
+          <a href="./resume.html" data-i18n="footer.resume">在线简历</a>
         </div>
+      </div>
+    </div>
 
-        <ol class="exp-list" id="experience-list"></ol>
-      </section>
+    <div class="footer-bottom mono">
+      <span>© 2026 CHUNYAN LIU</span>
+      <span>BEIJING · GITHUB PAGES</span>
+    </div>
+  </footer>
 
-      <!-- Projects (2-column visual gallery rendered from projects.config.js) -->
-      <section id="projects" class="section" aria-label="Selected projects">
-        <div class="section-heading">
-          <h2 data-i18n="nav.projects">作品与实践</h2>
-          <span class="section-hint" data-i18n="projectsHint">点击截图查看大图或演示</span>
-        </div>
-
-        <ol class="project-grid" id="projects-list"></ol>
-      </section>
-
-      <footer class="footer">
-        <p data-i18n="footer.note">
-          如果你在探索 AI 教育、企业 Agent 工作流，或想就以上项目交流，欢迎写信至
-          <a href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>。
-        </p>
-      </footer>
-    </main>
-  </div>
-
-  <!-- Studio Media Lightbox with gallery navigation -->
+  <!-- Gallery Lightbox -->
   <div
     class="lightbox"
     id="media-lightbox"
@@ -195,28 +221,16 @@
       <div class="lightbox-header">
         <div class="lightbox-heading">
           <span class="lightbox-title" id="lightbox-title"></span>
-          <span class="lightbox-counter" id="lightbox-counter"></span>
+          <span class="mono lightbox-counter" id="lightbox-counter"></span>
         </div>
         <div class="lightbox-controls">
-          <button class="lightbox-nav-btn" id="lightbox-prev" type="button" aria-label="Previous">
-            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path fill-rule="evenodd" d="M11.78 5.22a.75.75 0 0 1 0 1.06L8.06 10l3.72 3.72a.75.75 0 1 1-1.06 1.06l-4.25-4.25a.75.75 0 0 1 0-1.06l4.25-4.25a.75.75 0 0 1 1.06 0Z" clip-rule="evenodd" />
-            </svg>
-          </button>
-          <button class="lightbox-nav-btn" id="lightbox-next" type="button" aria-label="Next">
-            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path fill-rule="evenodd" d="M8.22 5.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L11.94 10 8.22 6.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" />
-            </svg>
-          </button>
-          <button class="lightbox-close" type="button" data-close-lightbox aria-label="Close">
-            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path d="M6.28 5.22a.75.75 0 0 0-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 1 0 1.06 1.06L10 11.06l3.72 3.72a.75.75 0 1 0 1.06-1.06L11.06 10l3.72-3.72a.75.75 0 0 0-1.06-1.06L10 8.94 6.28 5.22Z" />
-            </svg>
-          </button>
+          <button class="lightbox-btn" id="lightbox-prev" type="button" aria-label="Previous">←</button>
+          <button class="lightbox-btn" id="lightbox-next" type="button" aria-label="Next">→</button>
+          <button class="lightbox-btn" type="button" data-close-lightbox aria-label="Close">✕</button>
         </div>
       </div>
       <div class="lightbox-body" id="lightbox-body"></div>
-      <div class="lightbox-footer" id="lightbox-footer">
+      <div class="lightbox-footer">
         <p class="lightbox-caption" id="lightbox-caption"></p>
         <div class="lightbox-links" id="lightbox-links"></div>
       </div>
