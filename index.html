@@ -25,110 +25,58 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="page">
-    <header class="header">
-      <div class="identity">
-        <h1 class="name">Chunyan Liu</h1>
-        <p class="subtitle" data-i18n="header.subtitle">Principal Applied Scientist, Microsoft Edge</p>
-      </div>
+  <div class="app-shell">
+    <!-- Quiet fixed top chrome -->
+    <header class="topbar">
+      <button class="brand-btn" type="button" data-jump-group="intro" aria-label="Go to start">
+        <span class="brand-name">Chunyan Liu</span>
+        <span class="brand-role" data-i18n="header.role">Microsoft Edge</span>
+      </button>
 
-      <nav class="header-actions" aria-label="Primary">
-        <a class="text-link" href="./resume.html" data-i18n="header.resume">简历</a>
+      <nav class="group-nav" aria-label="Sections">
+        <button class="group-tab is-active" type="button" data-jump-group="intro" data-i18n="nav.intro">简介</button>
+        <button class="group-tab" type="button" data-jump-group="experience" data-i18n="nav.experience">履历</button>
+        <button class="group-tab" type="button" data-jump-group="projects" data-i18n="nav.projects">作品</button>
+        <button class="group-tab" type="button" data-jump-group="contact" data-i18n="nav.contact">联系</button>
+      </nav>
+
+      <div class="topbar-right">
+        <a class="top-link" href="./resume.html" data-i18n="header.resume">简历</a>
         <a
-          class="text-link"
+          class="top-link"
           href="https://github.com/xiaocliuAI"
           target="_blank"
           rel="noopener noreferrer"
         >GitHub</a>
-        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language">
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">
           EN
         </button>
-      </nav>
+      </div>
     </header>
 
-    <main>
-      <!-- Intro -->
-      <section class="intro" aria-label="Introduction">
-        <p data-i18n="intro.p1">
-          我在微软从事应用 AI 研发十三年，先后参与和主导了 Bing 搜索、微软小冰、MSN 信息流与 Microsoft Edge 的多代产品。目前带队负责 Edge 中的上下文 AI 搜索与大模型任务续接 Agent，把底层模型能力从原型一步步推进到全球上线。
-        </p>
-        <p data-i18n="intro.p2">
-          工作之外，我保持亲手做小产品的习惯，主要关注 AI 教育与企业提效两个方向，也在维护内容专栏「师姐带你玩儿AI」，用平实的方式记录一手模型实测与能直接复用的工作流。
-        </p>
-      </section>
-
-      <!-- Interactive Product Showcase -->
-      <section id="projects" class="section" aria-labelledby="projects-heading">
-        <div class="section-head">
-          <h2 id="projects-heading" class="section-title" data-i18n="sections.projects">作品与实践</h2>
-          <span class="section-meta" data-i18n="projects.hint">选择项目预览，点击画面查看大图</span>
-        </div>
-
-        <div class="stage" id="project-stage">
-          <button
-            class="stage-trigger"
-            id="stage-trigger"
-            type="button"
-            aria-label="Inspect screenshot"
-          >
-            <img id="stage-image" src="" alt="" />
-            <span class="stage-badge" id="stage-badge" hidden></span>
-          </button>
-
-          <div class="stage-bar">
-            <div class="stage-info">
-              <span class="stage-title" id="stage-title"></span>
-              <span class="stage-tags" id="stage-tags"></span>
-            </div>
-            <div class="stage-actions" id="stage-actions"></div>
-          </div>
-        </div>
-
-        <ul class="project-list" id="project-list" role="listbox" aria-label="Projects"></ul>
-      </section>
-
-      <!-- Experience -->
-      <section id="experience" class="section" aria-labelledby="experience-heading">
-        <div class="section-head">
-          <h2 id="experience-heading" class="section-title" data-i18n="sections.experience">微软履历</h2>
-          <a class="text-link section-link" href="./resume.html" data-i18n="experience.fullResume">
-            查看完整简历
-          </a>
-        </div>
-
-        <ol class="exp-list" id="experience-list"></ol>
-      </section>
-
-      <!-- Contact -->
-      <section id="contact" class="section section-contact" aria-labelledby="contact-heading">
-        <div class="section-head">
-          <h2 id="contact-heading" class="section-title" data-i18n="sections.contact">联系</h2>
-        </div>
-
-        <p class="contact-copy" data-i18n="contact.copy">
-          如果你在做 AI 教育、企业 Agent 工作流，或者想就以上项目交流，欢迎写信给我。
-        </p>
-
-        <div class="contact-row">
-          <a class="text-link strong-link" href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>
-          <button
-            id="copy-email"
-            class="subtle-btn"
-            type="button"
-            data-email="xiaocliu007@outlook.com"
-            data-i18n="ui.copy"
-          >复制邮箱</button>
-        </div>
-      </section>
+    <!-- Horizontal Sliding Windows Viewport -->
+    <main class="deck-viewport" aria-label="Sliding windows">
+      <div class="deck-track" id="deck-track" tabindex="0"></div>
     </main>
 
-    <footer class="footer">
-      <span>Chunyan Liu</span>
-      <span data-i18n="footer.location">北京</span>
+    <!-- Minimal Bottom Control Bar -->
+    <footer class="bottombar">
+      <div class="bottom-left">
+        <span class="slide-counter" id="slide-counter">1 / 9</span>
+        <span class="slide-label" id="slide-label"></span>
+      </div>
+
+      <div class="slide-dots" id="slide-dots" role="tablist" aria-label="Window indicators"></div>
+
+      <div class="bottom-nav">
+        <span class="key-hint" data-i18n="ui.hint">← → 或滑动切换</span>
+        <button class="nav-arrow" id="btn-prev" type="button" aria-label="Previous window">←</button>
+        <button class="nav-arrow" id="btn-next" type="button" aria-label="Next window">→</button>
+      </div>
     </footer>
   </div>
 
-  <!-- Minimal Fullscreen Viewer for Screenshot / Demo Video -->
+  <!-- Clean Fullscreen Viewer for Screenshot / Demo Video -->
   <div
     class="lightbox"
     id="media-lightbox"
@@ -140,15 +88,8 @@
     <div class="lightbox-backdrop" data-close-lightbox></div>
     <div class="lightbox-dialog">
       <div class="lightbox-top">
-        <div class="lightbox-meta">
-          <span class="lightbox-title" id="lightbox-title"></span>
-          <span class="lightbox-count" id="lightbox-counter"></span>
-        </div>
-        <div class="lightbox-nav">
-          <button class="lb-btn" id="lightbox-prev" type="button" aria-label="Previous">←</button>
-          <button class="lb-btn" id="lightbox-next" type="button" aria-label="Next">→</button>
-          <button class="lb-btn" type="button" data-close-lightbox aria-label="Close">✕</button>
-        </div>
+        <span class="lightbox-title" id="lightbox-title"></span>
+        <button class="lb-close" type="button" data-close-lightbox aria-label="Close">✕</button>
       </div>
       <div class="lightbox-media" id="lightbox-body"></div>
       <div class="lightbox-bottom">
