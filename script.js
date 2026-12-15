@@ -2,13 +2,43 @@ const translations = {
   zh: {
     title: "Chunyan Liu",
     sidebar: {
-      role: "独立构建者 · AI 应用实践者与 Mentor",
-      tagline: "聚焦 AI × 教育与 AI × 企业提效，做真正好用的小产品，写克制落地的实测分享。",
+      role: "Principal Applied Scientist · 独立构建者与 Mentor",
+      tagline: "微软 13 年 AI 产品与算法经验；聚焦 AI × 教育与 AI × 企业提效，做真正好用的小产品。",
     },
     nav: {
       about: "关于",
+      experience: "经历",
       projects: "作品与实践",
       principles: "做事原则",
+    },
+    experience: {
+      viewResume: "查看完整简历",
+      items: [
+        {
+          period: "2022 — 至今",
+          title: "Principal Applied Scientist, Tech Lead · Microsoft Edge",
+          desc: "主导 Edge AI 搜索上下文理解（Groundedness +5.5、Factual Accuracy +3.5、冗余搜索调用 34% → 8%）、LLM 任务续接 Agent（Edge Journeys）从设计到全球 GA，以及日均 7000 万请求的 Site & App Index 平台建设。",
+          tags: ["LLM Agents", "AI Search", "Evaluation", "Azure"],
+        },
+        {
+          period: "2020 — 2022",
+          title: "Applied Scientist · MSN News & Feeds",
+          desc: "从零搭建 MSN 信息流负反馈建模体系（近实时处理、训练数据与离在线评测），全球上线「隐藏话题」与强化降权算法，显著降低用户负反馈投诉。",
+          tags: ["Recommendation", "Ranking", "A/B Testing"],
+        },
+        {
+          period: "2015 — 2020",
+          title: "Applied Scientist · 微软小冰（XiaoIce）计算机视觉",
+          desc: "端到端主导小冰个性化颜值测评并成为高流量爆款；构建 13 万+ 人物识别知识图谱索引，上线实时相机人脸识别/质量评估与端侧 MobileNet 模型，并支持微信短视频配文及日本 Rinna 宠物识别。",
+          tags: ["Computer Vision", "CNNs", "MobileNet", "Face Recognition"],
+        },
+        {
+          period: "2013 — 2015",
+          title: "Applied Scientist · Bing Search（中日韩市场）",
+          desc: "搭建 CJK 市场直达答案触发流水线（别名打分、自动触发与反馈闭环），提升中国区答案收益 1.35%，并推动日本与韩国搜索排序与触发落地。",
+          tags: ["Search", "Learning to Rank", "Answer Triggering"],
+        },
+      ],
     },
     about: {
       p1: "我是一名拥有 <strong>13+ 年科技大厂经验</strong>的算法与浏览器 AI 应用从业者。过去十多年里，我一直在把前沿模型能力变成用户顺手可用的产品体验；现在，我以<strong>独立构建者与 Mentor</strong> 的身份，把精力聚焦在两个自己最在意、也最能产生真实价值的方向：<strong>AI × 教育</strong> 与 <strong>AI × 企业提效</strong>。",
@@ -44,13 +74,43 @@ const translations = {
   en: {
     title: "Chunyan Liu",
     sidebar: {
-      role: "Independent AI Builder & Mentor",
-      tagline: "Building practical tools at the intersection of AI × Education and AI × Enterprise, and sharing honest hands-on notes.",
+      role: "Principal Applied Scientist · Independent Builder & Mentor",
+      tagline: "13 years at Microsoft shipping consumer AI products; now building practical tools for AI × Education & Enterprise.",
     },
     nav: {
       about: "About",
+      experience: "Experience",
       projects: "Projects",
       principles: "Principles",
+    },
+    experience: {
+      viewResume: "View Full Résumé",
+      items: [
+        {
+          period: "2022 — PRESENT",
+          title: "Principal Applied Scientist, Tech Lead · Microsoft Edge",
+          desc: "Tech lead for context-aware AI search in Edge (groundedness +5.5, factual accuracy +3.5, unnecessary web searches cut from 34% to 8%), Edge Journeys LLM task-continuation agent (design to GA), and the 70M-req/day Site & App Index platform.",
+          tags: ["LLM Agents", "AI Search", "Evaluation", "Azure"],
+        },
+        {
+          period: "2020 — 2022",
+          title: "Applied Scientist · MSN News & Feeds",
+          desc: "Built negative-feedback modeling for the MSN news feed from scratch (near-real-time processor, training data, offline/online eval), shipping topic & embedding demotion globally to cut user complaints.",
+          tags: ["Recommendation", "Ranking", "A/B Testing"],
+        },
+        {
+          period: "2015 — 2020",
+          title: "Applied Scientist · XiaoIce AI Chatbot (Computer Vision)",
+          desc: "Designed and shipped XiaoIce's personalized face-beauty feature end to end; built a 130K+ celebrity recognition index, shipped real-time face recognition and on-device MobileNet models, plus image commenting and Rinna dog recognition.",
+          tags: ["Computer Vision", "CNNs", "MobileNet", "Face Recognition"],
+        },
+        {
+          period: "2013 — 2015",
+          title: "Applied Scientist · Bing Search (CJK Markets)",
+          desc: "Built answer-triggering pipelines (alias scoring, auto-triggering, feedback loops) across China, Japan, and Korea; raised answer surplus by 1.35% in China and ported image/video rankers to Korea.",
+          tags: ["Search", "Learning to Rank", "Answer Triggering"],
+        },
+      ],
     },
     about: {
       p1: "I’m an engineer and builder with <strong>13+ years of experience</strong> working on algorithms and in-browser AI at big tech. Today I work independently as a <strong>Builder and Mentor</strong>, focusing on two areas where practical AI makes a tangible difference: <strong>AI × Education</strong> and <strong>AI × Enterprise</strong>.",
@@ -159,6 +219,37 @@ function closeLightbox() {
   document.body.style.overflow = "";
 }
 
+function renderExperience(lang) {
+  const list = document.getElementById("experience-list");
+  const items = ((translations[lang] || translations.zh).experience || {}).items || [];
+  if (!list) return;
+
+  list.innerHTML = items
+    .map((item) => {
+      const tagsHtml = (item.tags || []).length
+        ? `<ul class="tag-list" aria-label="Skills">${item.tags
+            .map((t) => `<li>${escapeHtml(t)}</li>`)
+            .join("")}</ul>`
+        : "";
+      return `
+        <li class="item">
+          <a class="item-card item-link" href="./resume.html">
+            <div class="item-left">${escapeHtml(item.period)}</div>
+            <div class="item-right">
+              <h3 class="item-title">
+                <span>${escapeHtml(item.title)}</span>
+                ${ARROW_SVG}
+              </h3>
+              <p class="item-desc">${escapeHtml(item.desc)}</p>
+              ${tagsHtml}
+            </div>
+          </a>
+        </li>
+      `;
+    })
+    .join("");
+}
+
 function renderProjects(lang) {
   const list = document.getElementById("projects-list");
   const projects = window.PROJECTS_CONFIG || [];
@@ -261,6 +352,7 @@ function applyLang(lang) {
     }
   });
 
+  renderExperience(lang);
   renderProjects(lang);
 
   const toggleBtn = document.getElementById("lang-toggle");

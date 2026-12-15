@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chunyan Liu — Résumé</title>
+  <meta
+    name="description"
+    content="Chunyan Liu — Principal Applied Scientist with 13 years at Microsoft across LLM products, AI search, recommendation, and computer vision."
+  />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./resume.css" />
+</head>
+<body>
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+  <!-- Top utility bar (hidden when printing) -->
+  <header class="toolbar no-print">
+    <div class="toolbar-inner">
+      <a class="back-link" href="./index.html">
+        <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M17 10a.75.75 0 0 1-.75.75H5.612l4.158 3.96a.75.75 0 1 1-1.04 1.08l-5.5-5.25a.75.75 0 0 1 0-1.08l5.5-5.25a.75.75 0 1 1 1.04 1.08L5.612 9.25H16.25A.75.75 0 0 1 17 10Z" clip-rule="evenodd" />
+        </svg>
+        <span data-i18n="ui.back">返回主页</span>
+      </a>
+
+      <div class="toolbar-actions">
+        <button id="theme-toggle" class="tool-btn" type="button" aria-label="Toggle theme">
+          <span id="theme-label">纸感浅色</span>
+        </button>
+        <button id="lang-toggle" class="tool-btn" type="button" aria-label="Switch language">
+          EN
+        </button>
+        <button id="print-btn" class="tool-btn tool-btn-primary" type="button">
+          <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M5 2.75C5 1.784 5.784 1 6.75 1h6.5c.966 0 1.75.784 1.75 1.75v3.552c.377.046.752.097 1.126.153A2.212 2.212 0 0 1 18 8.653v4.097A2.25 2.25 0 0 1 15.75 15h-.241l.305 1.984A1.75 1.75 0 0 1 14.084 19H5.915a1.75 1.75 0 0 1-1.73-2.016L4.492 15H4.25A2.25 2.25 0 0 1 2 12.75V8.653c0-1.082.775-2.034 1.874-2.198.374-.056.75-.107 1.127-.153L5 2.75Zm8.5 3.397a41.533 41.533 0 0 0-7 0V2.75a.25.25 0 0 1 .25-.25h6.5a.25.25 0 0 1 .25.25v3.397ZM6.608 12.5a.25.25 0 0 0-.247.212l-.693 4.5a.25.25 0 0 0 .247.288h8.17a.25.25 0 0 0 .246-.288l-.692-4.5a.25.25 0 0 0-.247-.212H6.608Z" clip-rule="evenodd" />
+          </svg>
+          <span data-i18n="ui.print">导出 PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="sheet">
+    <!-- Header -->
+    <section class="resume-header">
+      <div class="header-main">
+        <h1 class="resume-name">Chunyan Liu</h1>
+        <p class="resume-title" data-i18n="header.title">
+          Principal Applied Scientist · LLM Products · Search &amp; Recommendation · Computer Vision
+        </p>
+      </div>
+
+      <ul class="header-meta">
+        <li data-i18n="header.location">中国 · 北京</li>
+        <li><a href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a></li>
+        <li><a href="https://github.com/xiaocliuAI" target="_blank" rel="noopener noreferrer">github.com/xiaocliuAI</a></li>
+        <li><a href="https://xiaocliuai.github.io/" target="_blank" rel="noopener noreferrer">xiaocliuai.github.io</a></li>
+      </ul>
+    </section>
+
+    <!-- Summary -->
+    <section class="resume-section">
+      <h2 class="sec-label" data-i18n="sections.summary">职业概述</h2>
+      <p class="summary-text" data-i18n="summary"></p>
+    </section>
+
+    <!-- Selected Achievements -->
+    <section class="resume-section">
+      <h2 class="sec-label" data-i18n="sections.achievements">核心成果</h2>
+      <div class="highlights-grid" id="highlights-grid"></div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section class="resume-section">
+      <div class="sec-head-row">
+        <h2 class="sec-label" data-i18n="sections.experience">工作经历</h2>
+        <div class="company-meta" id="company-meta"></div>
+      </div>
+      <div class="timeline" id="experience-timeline"></div>
+    </section>
+
+    <!-- Core Skills -->
+    <section class="resume-section">
+      <h2 class="sec-label" data-i18n="sections.skills">核心技能</h2>
+      <dl class="skills-grid" id="skills-grid"></dl>
+    </section>
+
+    <!-- Education -->
+    <section class="resume-section section-last">
+      <h2 class="sec-label" data-i18n="sections.education">教育背景</h2>
+      <ul class="edu-list" id="edu-list"></ul>
+    </section>
+  </main>
+
+  <script src="./resume.js"></script>
+</body>
+</html>

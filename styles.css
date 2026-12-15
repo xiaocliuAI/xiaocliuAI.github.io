@@ -466,6 +466,29 @@ button:focus-visible {
   transform: translate(2px, -2px);
 }
 
+/* Resume CTA link under Experience */
+.section-cta {
+  margin-top: 28px;
+}
+
+.resume-cta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-bright);
+  transition: color 0.18s ease;
+}
+
+.resume-cta-link:hover {
+  color: var(--accent);
+}
+
+.resume-cta-link:hover .arrow-icon {
+  transform: translate(3px, -3px);
+}
+
 /* Media Lightbox */
 .lightbox {
   position: fixed;
