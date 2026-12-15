@@ -381,7 +381,7 @@ function initSpotlight() {
   window.addEventListener(
     "pointermove",
     (e) => {
-      el.style.background = `radial-gradient(580px at ${e.clientX}px ${e.clientY}px, rgba(56, 189, 248, 0.08), transparent 78%)`;
+      el.style.background = `radial-gradient(560px at ${e.clientX}px ${e.clientY}px, rgba(15, 118, 110, 0.045), transparent 76%)`;
     },
     { passive: true }
   );

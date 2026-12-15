@@ -1,19 +1,21 @@
 :root {
-  --bg: #080c14;
-  --bg-elevated: rgba(17, 24, 39, 0.56);
-  --bg-card: rgba(15, 23, 38, 0.52);
-  --bg-card-hover: rgba(23, 34, 54, 0.72);
-  --text-bright: #f1f5f9;
-  --text: #94a3b8;
+  --bg: #f8fafc;
+  --bg-elevated: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #ffffff;
+  --text-bright: #0f172a;
+  --text: #475569;
   --text-muted: #64748b;
-  --border: rgba(148, 163, 184, 0.11);
-  --border-hover: rgba(148, 163, 184, 0.24);
-  --specular: rgba(255, 255, 255, 0.08);
-  --accent: #5eead4;
-  --accent-soft: rgba(94, 234, 212, 0.1);
-  --tag-bg: rgba(148, 163, 184, 0.08);
-  --tag-border: rgba(148, 163, 184, 0.14);
-  --tag-text: #cbd5e1;
+  --border: rgba(15, 23, 42, 0.08);
+  --border-hover: rgba(15, 23, 42, 0.16);
+  --specular: rgba(255, 255, 255, 0.9);
+  --accent: #0f766e;
+  --accent-soft: rgba(15, 118, 110, 0.08);
+  --tag-bg: #f1f5f9;
+  --tag-border: rgba(15, 23, 42, 0.07);
+  --tag-text: #334155;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 12px 32px -12px rgba(15, 23, 42, 0.12), 0 2px 6px -2px rgba(15, 23, 42, 0.05);
   --font-display: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -42,8 +44,8 @@ body {
 }
 
 ::selection {
-  background-color: rgba(94, 234, 212, 0.22);
-  color: #f8fafc;
+  background-color: rgba(15, 118, 110, 0.16);
+  color: #0f172a;
 }
 
 a {
@@ -58,15 +60,15 @@ button:focus-visible {
   border-radius: 5px;
 }
 
-/* Subtle top ambient atmosphere + soft cursor spotlight */
+/* Subtle top airy daylight wash + gentle cursor glow */
 .ambient-glow {
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 0;
   background:
-    radial-gradient(900px 460px at 18% -10%, rgba(56, 189, 248, 0.08), transparent 65%),
-    radial-gradient(760px 420px at 85% 0%, rgba(99, 102, 241, 0.06), transparent 65%);
+    radial-gradient(960px 440px at 14% -8%, rgba(14, 165, 233, 0.065), transparent 65%),
+    radial-gradient(820px 420px at 88% -6%, rgba(15, 118, 110, 0.055), transparent 65%);
 }
 
 .spotlight {
@@ -74,7 +76,7 @@ button:focus-visible {
   inset: 0;
   pointer-events: none;
   z-index: 25;
-  background: radial-gradient(580px at 50% 25%, rgba(56, 189, 248, 0.075), transparent 78%);
+  background: radial-gradient(560px at 50% 25%, rgba(15, 118, 110, 0.04), transparent 76%);
 }
 
 /* Two-column sticky split layout */
@@ -128,7 +130,7 @@ button:focus-visible {
   font-weight: 500;
   line-height: 1.45;
   letter-spacing: -0.01em;
-  color: #dbe4f0;
+  color: #334155;
 }
 
 .tagline {
@@ -161,9 +163,9 @@ button:focus-visible {
 .nav-indicator {
   display: inline-block;
   width: 28px;
-  height: 1px;
+  height: 1.5px;
   margin-right: 16px;
-  background-color: rgba(100, 116, 139, 0.55);
+  background-color: rgba(100, 116, 139, 0.35);
   transition: width 0.25s var(--ease), background-color 0.25s var(--ease);
 }
 
@@ -231,7 +233,7 @@ button:focus-visible {
   align-items: center;
   gap: 8px;
   appearance: none;
-  background: var(--bg-card);
+  background: #ffffff;
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 6px 11px;
@@ -239,7 +241,8 @@ button:focus-visible {
   font-size: 12.5px;
   color: var(--text);
   cursor: pointer;
-  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
 }
 
 .email-pill svg {
@@ -252,7 +255,7 @@ button:focus-visible {
 .email-pill:hover {
   color: var(--text-bright);
   border-color: var(--border-hover);
-  background: var(--bg-card-hover);
+  box-shadow: 0 4px 12px -4px rgba(15, 23, 42, 0.1);
 }
 
 .email-pill:hover svg {
@@ -261,7 +264,7 @@ button:focus-visible {
 
 .lang-btn {
   appearance: none;
-  background: transparent;
+  background: #ffffff;
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 6px 12px;
@@ -271,12 +274,13 @@ button:focus-visible {
   letter-spacing: 0.04em;
   color: var(--text);
   cursor: pointer;
+  box-shadow: var(--shadow-sm);
   transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
 }
 
 .lang-btn:hover {
   color: var(--accent);
-  border-color: rgba(94, 234, 212, 0.35);
+  border-color: rgba(15, 118, 110, 0.35);
   background-color: var(--accent-soft);
 }
 
@@ -411,7 +415,7 @@ button:focus-visible {
 
 @media (hover: hover) {
   .exp-list:hover .exp-item {
-    opacity: 0.52;
+    opacity: 0.56;
   }
 
   .exp-list:hover .exp-item:hover {
@@ -419,9 +423,9 @@ button:focus-visible {
   }
 
   .exp-item:hover .exp-card {
-    background-color: var(--bg-card);
+    background-color: #ffffff;
     border-color: var(--border);
-    box-shadow: inset 0 1px 0 0 var(--specular), 0 12px 28px -18px rgba(0, 0, 0, 0.7);
+    box-shadow: var(--shadow-md);
   }
 
   .exp-item:hover .exp-title {
@@ -492,7 +496,9 @@ button:focus-visible {
 
 .exp-item:hover .tag-list li,
 .project-card:hover .tag-list li {
-  border-color: rgba(94, 234, 212, 0.22);
+  border-color: rgba(15, 118, 110, 0.22);
+  color: var(--accent);
+  background-color: var(--accent-soft);
 }
 
 /* Projects: 2-column high-craft visual gallery */
@@ -518,13 +524,13 @@ button:focus-visible {
   border: 1px solid var(--border);
   border-radius: 14px;
   overflow: hidden;
-  box-shadow: inset 0 1px 0 0 var(--specular);
-  transition: transform 0.3s var(--ease), border-color 0.25s var(--ease), background-color 0.25s var(--ease), box-shadow 0.3s var(--ease);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s var(--ease), border-color 0.25s var(--ease), box-shadow 0.3s var(--ease);
 }
 
 @media (hover: hover) {
   .project-grid:hover .project-item {
-    opacity: 0.62;
+    opacity: 0.68;
   }
 
   .project-grid:hover .project-item:hover {
@@ -533,9 +539,8 @@ button:focus-visible {
 
   .project-card:hover {
     transform: translateY(-3px);
-    background: var(--bg-card-hover);
     border-color: var(--border-hover);
-    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.12), 0 18px 40px -20px rgba(0, 0, 0, 0.8);
+    box-shadow: var(--shadow-md);
   }
 
   .project-card:hover .project-title {
@@ -566,10 +571,10 @@ button:focus-visible {
   width: 100%;
   aspect-ratio: 16 / 10;
   padding: 0;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 9px;
   overflow: hidden;
-  background: #0d1320;
+  background: #f1f5f9;
   cursor: pointer;
 }
 
@@ -578,14 +583,7 @@ button:focus-visible {
   height: 100%;
   object-fit: cover;
   display: block;
-  filter: brightness(0.94) contrast(1.02);
-  transition: transform 0.45s var(--ease), filter 0.3s ease;
-}
-
-@media (hover: hover) {
-  .project-card:hover .project-shot img {
-    filter: brightness(1) contrast(1);
-  }
+  transition: transform 0.45s var(--ease);
 }
 
 .shot-zoom-hint {
@@ -595,13 +593,14 @@ button:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 4px 9px;
+  padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(8, 12, 20, 0.8);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: var(--text-bright);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+  color: #0f172a;
   font-size: 11px;
   font-weight: 500;
   opacity: 0;
@@ -745,9 +744,9 @@ button:focus-visible {
 .lightbox-backdrop {
   position: absolute;
   inset: 0;
-  background-color: rgba(2, 6, 14, 0.86);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background-color: rgba(15, 23, 42, 0.56);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
 .lightbox-panel {
@@ -755,11 +754,11 @@ button:focus-visible {
   z-index: 1;
   width: 100%;
   max-width: 980px;
-  background-color: #0d1320;
-  border: 1px solid rgba(148, 163, 184, 0.2);
+  background-color: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.12);
   border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.85);
+  box-shadow: 0 32px 80px rgba(15, 23, 42, 0.28);
   transform: translateY(10px) scale(0.985);
   transition: transform 0.25s var(--ease);
 }
@@ -836,7 +835,7 @@ button:focus-visible {
 }
 
 .lightbox-body {
-  background-color: #05080f;
+  background-color: #f1f5f9;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -860,7 +859,7 @@ button:focus-visible {
   gap: 16px;
   padding: 13px 18px;
   border-top: 1px solid var(--border);
-  background: rgba(15, 23, 38, 0.6);
+  background: #f8fafc;
 }
 
 .lightbox-caption {

@@ -311,7 +311,7 @@ function getInitialLang() {
 function getInitialTheme() {
   const saved = localStorage.getItem("resume-theme");
   if (saved === "light" || saved === "dark") return saved;
-  return "dark";
+  return "light";
 }
 
 let currentLang = getInitialLang();
