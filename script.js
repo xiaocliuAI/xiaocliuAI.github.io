@@ -2,14 +2,22 @@ const translations = {
   zh: {
     title: "Chunyan Liu",
     sidebar: {
+      location: "北京 · 微软 · 应用 AI",
       role: "Principal Applied Scientist · Microsoft Edge",
       tagline: "13 年消费级 AI 产品与算法研发，专注大模型 Agent、搜索与推荐；工作之外亲手构建 AI × 教育与企业提效工具。",
+      resume: "完整简历",
     },
     nav: {
       about: "关于",
       experience: "经历",
       projects: "作品与实践",
     },
+    metrics: {
+      m1: "微软消费级 AI 研发",
+      m2: "Edge 索引平台日请求",
+      m3: "AI 搜索 Groundedness 提升",
+    },
+    projectsHint: "点击任意截图放大或观看演示",
     experience: {
       viewResume: "查看完整简历",
       items: [
@@ -50,20 +58,28 @@ const translations = {
     ui: {
       copied: "已复制邮箱",
       watchDemo: "观看演示",
-      viewScreenshot: "查看截图",
+      viewScreenshot: "查看大图",
     },
   },
   en: {
     title: "Chunyan Liu",
     sidebar: {
+      location: "Beijing · Microsoft · Applied AI",
       role: "Principal Applied Scientist · Microsoft Edge",
       tagline: "13 years building consumer AI products at Microsoft across LLMs, search, and vision; building practical AI tools for education and enterprise on the side.",
+      resume: "Full Résumé",
     },
     nav: {
       about: "About",
       experience: "Experience",
       projects: "Projects",
     },
+    metrics: {
+      m1: "Consumer AI at Microsoft",
+      m2: "Edge Site & App Index scale",
+      m3: "AI Search groundedness gain",
+    },
+    projectsHint: "Click any preview to inspect or watch demo",
     experience: {
       viewResume: "View Full Résumé",
       items: [
@@ -104,7 +120,7 @@ const translations = {
     ui: {
       copied: "Email copied",
       watchDemo: "Watch Demo",
-      viewScreenshot: "Screenshot",
+      viewScreenshot: "Inspect",
     },
   },
 };
@@ -113,8 +129,7 @@ const HTML_KEYS = new Set(["about.p1", "about.p2", "about.p3", "footer.note"]);
 
 const ARROW_SVG = `<svg class="arrow-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" /></svg>`;
 const PLAY_SVG = `<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M6.3 2.84A1.5 1.5 0 0 0 4 4.11v11.78a1.5 1.5 0 0 0 2.3 1.27l9.344-5.891a1.5 1.5 0 0 0 0-2.538L6.3 2.841Z" /></svg>`;
-const LINK_SVG = `<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" /></svg>`;
-const IMAGE_SVG = `<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1 5.25A2.25 2.25 0 0 1 3.25 3h13.5A2.25 2.25 0 0 1 19 5.25v9.5A2.25 2.25 0 0 1 16.75 17H3.25A2.25 2.25 0 0 1 1 14.75v-9.5Zm1.5 5.81v3.69c0 .414.336.75.75.75h13.5a.75.75 0 0 0 .75-.75v-2.69l-2.22-2.219a.75.75 0 0 0-1.06 0l-1.91 1.909.47.47a.75.75 0 1 1-1.06 1.06L6.53 8.091a.75.75 0 0 0-1.06 0l-2.97 2.97ZM12 7a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" clip-rule="evenodd" /></svg>`;
+const EXPAND_SVG = `<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M13.28 7.78l3.22-3.22v2.69a.75.75 0 001.5 0v-4.5a.75.75 0 00-.75-.75h-4.5a.75.75 0 000 1.5h2.69l-3.22 3.22a.75.75 0 001.06 1.06zM2 17.25v-4.5a.75.75 0 011.5 0v2.69l3.22-3.22a.75.75 0 011.06 1.06L4.56 16.5h2.69a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z" /></svg>`;
 
 function getByPath(obj, path) {
   return path.split(".").reduce((acc, key) => (acc ? acc[key] : undefined), obj);
@@ -137,17 +152,41 @@ function getInitialLang() {
 }
 
 let currentLang = getInitialLang();
+let activeMediaIndex = -1;
 
-/* Lightbox controller */
-function openLightbox({ type, src, title }) {
+function getGalleryProjects() {
+  return (window.PROJECTS_CONFIG || []).filter(
+    (p) => (p.screenshot && p.screenshot.trim()) || (p.video && p.video.trim())
+  );
+}
+
+/* Studio Lightbox Controller with Prev/Next navigation */
+function renderLightboxAt(index, forceType) {
+  const items = getGalleryProjects();
+  if (!items.length) return;
+
+  const safeIdx = ((index % items.length) + items.length) % items.length;
+  activeMediaIndex = safeIdx;
+  const p = items[safeIdx];
+  const copy = p[currentLang] || p.zh;
+
   const lightbox = document.getElementById("media-lightbox");
   const titleEl = document.getElementById("lightbox-title");
+  const counterEl = document.getElementById("lightbox-counter");
   const bodyEl = document.getElementById("lightbox-body");
+  const captionEl = document.getElementById("lightbox-caption");
+  const linksEl = document.getElementById("lightbox-links");
   if (!lightbox || !titleEl || !bodyEl) return;
 
-  titleEl.textContent = title || "";
-  bodyEl.innerHTML = "";
+  const hasVideo = Boolean(p.video && p.video.trim());
+  const type = forceType || (hasVideo ? "video" : "image");
+  const src = type === "video" ? p.video : p.screenshot;
 
+  titleEl.textContent = copy.title;
+  if (counterEl) counterEl.textContent = `${safeIdx + 1} / ${items.length}`;
+  if (captionEl) captionEl.textContent = copy.desc;
+
+  bodyEl.innerHTML = "";
   if (type === "video") {
     const video = document.createElement("video");
     video.src = src;
@@ -158,8 +197,18 @@ function openLightbox({ type, src, title }) {
   } else {
     const img = document.createElement("img");
     img.src = src;
-    img.alt = title || "";
+    img.alt = copy.title;
     bodyEl.appendChild(img);
+  }
+
+  if (linksEl) {
+    const extraLinks = (p.links || []).filter((l) => l.url && l.url.trim());
+    linksEl.innerHTML = extraLinks
+      .map((l) => {
+        const label = typeof l.label === "string" ? l.label : l.label[currentLang] || l.label.zh;
+        return `<a class="action-chip" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHtml(label)}</span>${ARROW_SVG}</a>`;
+      })
+      .join("");
   }
 
   lightbox.classList.add("is-open");
@@ -181,6 +230,7 @@ function closeLightbox() {
   lightbox.classList.remove("is-open");
   lightbox.setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
+  activeMediaIndex = -1;
 }
 
 function renderExperience(lang) {
@@ -196,15 +246,15 @@ function renderExperience(lang) {
             .join("")}</ul>`
         : "";
       return `
-        <li class="item">
-          <a class="item-card item-link" href="./resume.html">
-            <div class="item-left">${escapeHtml(item.period)}</div>
-            <div class="item-right">
-              <h3 class="item-title">
+        <li class="exp-item">
+          <a class="exp-card" href="./resume.html">
+            <div class="exp-period">${escapeHtml(item.period)}</div>
+            <div>
+              <h3 class="exp-title">
                 <span>${escapeHtml(item.title)}</span>
                 ${ARROW_SVG}
               </h3>
-              <p class="item-desc">${escapeHtml(item.desc)}</p>
+              <p class="exp-desc">${escapeHtml(item.desc)}</p>
               ${tagsHtml}
             </div>
           </a>
@@ -217,6 +267,7 @@ function renderExperience(lang) {
 function renderProjects(lang) {
   const list = document.getElementById("projects-list");
   const projects = window.PROJECTS_CONFIG || [];
+  const gallery = getGalleryProjects();
   const ui = (translations[lang] || translations.zh).ui;
   if (!list) return;
 
@@ -227,53 +278,46 @@ function renderProjects(lang) {
       const hasVideo = Boolean(p.video && p.video.trim());
       const hasPrimary = Boolean(p.primaryUrl && p.primaryUrl.trim());
       const extraLinks = (p.links || []).filter((l) => l.url && l.url.trim());
+      const galleryIndex = gallery.findIndex((g) => g.id === p.id);
 
-      // Left column: screenshot thumbnail when provided, otherwise clean category label
-      const leftHtml = hasShot
-        ? `<button
-            class="thumb-btn"
-            type="button"
-            data-media-type="${hasVideo ? "video" : "image"}"
-            data-media-src="${escapeHtml(hasVideo ? p.video : p.screenshot)}"
-            data-media-title="${escapeHtml(copy.title)}"
-            aria-label="${escapeHtml(hasVideo ? ui.watchDemo : ui.viewScreenshot)}: ${escapeHtml(copy.title)}"
-          >
-            <img src="${escapeHtml(p.screenshot)}" alt="${escapeHtml(copy.title)}" loading="lazy" />
-            ${
-              hasVideo
-                ? `<span class="thumb-play-badge">${PLAY_SVG}${escapeHtml(p.videoDuration || "DEMO")}</span>`
-                : ""
-            }
-          </button>`
-        : `<div class="item-left">${escapeHtml(copy.meta)}</div>`;
+      const shotHtml = hasShot
+        ? `<div class="project-shot-wrap">
+            <button
+              class="project-shot"
+              type="button"
+              data-gallery-index="${galleryIndex}"
+              data-media-type="${hasVideo ? "video" : "image"}"
+              aria-label="${escapeHtml(hasVideo ? ui.watchDemo : ui.viewScreenshot)}: ${escapeHtml(copy.title)}"
+            >
+              <img src="${escapeHtml(p.screenshot)}" alt="${escapeHtml(copy.title)}" loading="lazy" />
+              <span class="shot-zoom-hint ${hasVideo ? "is-video" : ""}">
+                ${hasVideo ? PLAY_SVG : EXPAND_SVG}
+                <span>${escapeHtml(hasVideo ? p.videoDuration || ui.watchDemo : ui.viewScreenshot)}</span>
+              </span>
+            </button>
+          </div>`
+        : "";
 
-      // Title (clickable link if primaryUrl exists)
       const titleHtml = hasPrimary
-        ? `<h3 class="item-title"><a href="${escapeHtml(p.primaryUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(copy.title)}${ARROW_SVG}</a></h3>`
-        : `<h3 class="item-title">${escapeHtml(copy.title)}</h3>`;
+        ? `<h3 class="project-title"><a href="${escapeHtml(p.primaryUrl)}" target="_blank" rel="noopener noreferrer"><span>${escapeHtml(copy.title)}</span>${ARROW_SVG}</a></h3>`
+        : `<h3 class="project-title">${escapeHtml(copy.title)}</h3>`;
 
-      // Action row: video demo button + screenshot button (if both exist) + external links
       const actionItems = [];
       if (hasVideo) {
         const dur = p.videoDuration ? ` (${escapeHtml(p.videoDuration)})` : "";
         actionItems.push(
-          `<button class="action-chip" type="button" data-media-type="video" data-media-src="${escapeHtml(p.video)}" data-media-title="${escapeHtml(copy.title)}">${PLAY_SVG}<span>${escapeHtml(ui.watchDemo)}${dur}</span></button>`
-        );
-      }
-      if (hasShot && hasVideo) {
-        actionItems.push(
-          `<button class="action-chip" type="button" data-media-type="image" data-media-src="${escapeHtml(p.screenshot)}" data-media-title="${escapeHtml(copy.title)}">${IMAGE_SVG}<span>${escapeHtml(ui.viewScreenshot)}</span></button>`
+          `<button class="action-chip" type="button" data-gallery-index="${galleryIndex}" data-media-type="video">${PLAY_SVG}<span>${escapeHtml(ui.watchDemo)}${dur}</span></button>`
         );
       }
       extraLinks.forEach((link) => {
         const label = typeof link.label === "string" ? link.label : link.label[lang] || link.label.zh;
         actionItems.push(
-          `<a class="action-chip is-ext" href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${LINK_SVG}<span>${escapeHtml(label)}</span></a>`
+          `<a class="action-chip" href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHtml(label)}</span>${ARROW_SVG}</a>`
         );
       });
 
       const actionsHtml = actionItems.length
-        ? `<div class="item-actions">${actionItems.join("")}</div>`
+        ? `<div class="project-actions">${actionItems.join("")}</div>`
         : "";
 
       const tagsHtml = (copy.tags || []).length
@@ -283,16 +327,19 @@ function renderProjects(lang) {
         : "";
 
       return `
-        <li class="item">
-          <div class="item-card">
-            ${leftHtml}
-            <div class="item-right">
+        <li class="project-item">
+          <article class="project-card">
+            ${shotHtml}
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-category">${escapeHtml(copy.meta)}</span>
+              </div>
               ${titleHtml}
-              <p class="item-desc">${escapeHtml(copy.desc)}</p>
+              <p class="project-desc">${escapeHtml(copy.desc)}</p>
               ${actionsHtml}
               ${tagsHtml}
             </div>
-          </div>
+          </article>
         </li>
       `;
     })
@@ -329,13 +376,12 @@ function applyLang(lang) {
 
 function initSpotlight() {
   const el = document.getElementById("spotlight");
-  if (!el) return;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
   window.addEventListener(
     "pointermove",
     (e) => {
-      el.style.background = `radial-gradient(600px at ${e.clientX}px ${e.clientY}px, rgba(29, 78, 216, 0.15), transparent 80%)`;
+      el.style.background = `radial-gradient(580px at ${e.clientX}px ${e.clientY}px, rgba(56, 189, 248, 0.08), transparent 78%)`;
     },
     { passive: true }
   );
@@ -352,18 +398,23 @@ function initScrollSpy() {
     });
   }
 
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          setActive(entry.target.id);
-        }
-      });
-    },
-    { rootMargin: "-25% 0px -60% 0px", threshold: 0 }
-  );
+  function updateFromScroll() {
+    if (window.scrollY < 80) {
+      setActive(sections[0].id);
+      return;
+    }
+    const offset = window.innerHeight * 0.28;
+    let current = sections[0].id;
+    for (const sec of sections) {
+      if (sec.getBoundingClientRect().top <= offset) {
+        current = sec.id;
+      }
+    }
+    setActive(current);
+  }
 
-  sections.forEach((sec) => observer.observe(sec));
+  updateFromScroll();
+  window.addEventListener("scroll", updateFromScroll, { passive: true });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -371,22 +422,18 @@ document.addEventListener("DOMContentLoaded", () => {
   initSpotlight();
   initScrollSpy();
 
-  const langBtn = document.getElementById("lang-toggle");
-  if (langBtn) {
-    langBtn.addEventListener("click", () => {
-      applyLang(currentLang === "zh" ? "en" : "zh");
-    });
-  }
+  document.getElementById("lang-toggle")?.addEventListener("click", () => {
+    applyLang(currentLang === "zh" ? "en" : "zh");
+  });
 
-  // Event delegation for screenshot / video triggers
   document.addEventListener("click", (e) => {
-    const trigger = e.target.closest("[data-media-src]");
+    const trigger = e.target.closest("[data-gallery-index]");
     if (trigger) {
-      openLightbox({
-        type: trigger.getAttribute("data-media-type"),
-        src: trigger.getAttribute("data-media-src"),
-        title: trigger.getAttribute("data-media-title"),
-      });
+      const idx = Number(trigger.getAttribute("data-gallery-index"));
+      const forceType = trigger.getAttribute("data-media-type");
+      if (!Number.isNaN(idx) && idx >= 0) {
+        renderLightboxAt(idx, forceType);
+      }
       return;
     }
 
@@ -395,10 +442,19 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  document.getElementById("lightbox-prev")?.addEventListener("click", () => {
+    if (activeMediaIndex >= 0) renderLightboxAt(activeMediaIndex - 1);
+  });
+
+  document.getElementById("lightbox-next")?.addEventListener("click", () => {
+    if (activeMediaIndex >= 0) renderLightboxAt(activeMediaIndex + 1);
+  });
+
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      closeLightbox();
-    }
+    if (activeMediaIndex < 0) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") renderLightboxAt(activeMediaIndex - 1);
+    if (e.key === "ArrowRight") renderLightboxAt(activeMediaIndex + 1);
   });
 
   const copyBtn = document.getElementById("copy-email");
