@@ -256,35 +256,34 @@ button:focus-visible {
 /* ==================== WINDOW 1: INTRO ==================== */
 .intro-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
-  gap: 44px;
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.88fr);
+  gap: 40px;
   align-items: center;
 }
 
-.intro-name {
-  margin: 0 0 8px;
-  font-size: 38px;
+.hero-statement {
+  margin: 0 0 14px;
+  font-size: 28px;
   font-weight: 600;
-  letter-spacing: -0.03em;
-  line-height: 1.15;
+  letter-spacing: -0.025em;
+  line-height: 1.32;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.intro-subline {
+  margin: 0 0 16px;
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.68;
   color: var(--ink);
 }
 
-.intro-role {
-  margin: 0 0 26px;
-  font-size: 15.5px;
-  color: var(--ink-muted);
-}
-
 .intro-copy p {
-  margin: 0 0 16px;
-  font-size: 15px;
-  line-height: 1.82;
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.8;
   color: var(--ink-secondary);
-}
-
-.intro-copy p:last-child {
-  margin-bottom: 0;
 }
 
 .intro-actions {
@@ -507,19 +506,136 @@ button:focus-visible {
 }
 
 .project-name {
-  margin: 0 0 14px;
-  font-size: 24px;
+  margin: 0 0 16px;
+  font-size: 22px;
   font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.28;
   color: var(--ink);
 }
 
-.project-desc {
-  margin: 0 0 20px;
-  font-size: 14.5px;
-  line-height: 1.78;
+.case-points {
+  margin: 0 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.case-point {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+}
+
+html[lang="en"] .case-point {
+  grid-template-columns: 68px minmax(0, 1fr);
+}
+
+.case-point dt {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.case-point dd {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
   color: var(--ink-secondary);
+}
+
+.case-point.is-outcome dt {
+  color: var(--ink);
+}
+
+.case-point.is-outcome dd {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+/* ==================== SERVICES WINDOW ==================== */
+.services-body {
+  justify-content: center;
+  gap: 24px;
+}
+
+.services-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.services-sub {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.service-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.service-num {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-bottom: 10px;
+}
+
+.service-title {
+  margin: 0 0 8px;
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.38;
+  color: var(--ink);
+}
+
+.service-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.68;
+  color: var(--ink-secondary);
+}
+
+.service-fit {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+
+.contact-prompt-hint {
+  margin: -14px 0 26px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background-color: var(--surface);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-muted);
 }
 
 .project-tags {
@@ -870,13 +986,19 @@ button:focus-visible {
   }
 
   .intro-layout,
-  .project-layout {
+  .project-layout,
+  .services-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 20px;
   }
 
-  .intro-name {
-    font-size: 30px;
+  .services-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-statement {
+    font-size: 24px;
   }
 
   .exp-row {

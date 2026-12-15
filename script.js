@@ -1,68 +1,97 @@
 const translations = {
   zh: {
-    title: "Chunyan Liu",
+    title: "Chunyan Liu — AI 落地与业务赋能",
     header: {
-      role: "Microsoft Edge",
-      resume: "简历",
+      role: "AI 落地与业务赋能",
+      resume: "完整简历",
     },
     nav: {
-      intro: "简介",
+      intro: "首页",
+      projects: "案例",
+      services: "合作",
       experience: "履历",
-      projects: "作品",
       contact: "联系",
     },
     intro: {
-      winTitle: "简介",
-      winMeta: "北京",
-      role: "Principal Applied Scientist, Microsoft Edge",
-      p1: "我在微软从事应用 AI 研发十三年，先后参与和主导了 Bing 搜索、微软小冰、MSN 信息流与 Microsoft Edge 的多代产品。目前带队负责 Edge 中的上下文 AI 搜索与大模型任务续接 Agent，把底层模型能力从原型一步步推进到全球上线。",
-      p2: "工作之外，我保持亲手做小产品的习惯，主要关注 AI 教育与企业提效两个方向，也在维护内容专栏「师姐带你玩儿AI」，用平实的方式记录一手模型实测与能直接复用的工作流。",
-      ctaProjects: "浏览作品 →",
-      ctaResume: "查看完整简历",
+      winTitle: "AI 实战落地名片",
+      winMeta: "微软 13 年 · Principal Applied Scientist",
+      headline: "帮企业和团队，把 AI 落地成真正能跑起来的业务系统。",
+      subline: "我是 Chunyan Liu（微软 13 年 AI 研发，现 Microsoft Edge 技术负责人）。懂底层模型，更懂亲手写代码把业务闭环跑通。",
+      p1: "比起讲概念或套壳演示，我更擅长切入公司里最耗人力的真实环节——比如海外获客与邮件跟进、团队微盘与企微知识库、办公文档与内部提效工具——先实测模型能力边界，再交付团队天天用得上的系统。",
+      ctaCases: "先看实战案例 →",
+      ctaServices: "合作方式",
       aside: [
-        { k: "当前角色", v: "Principal Applied Scientist · Tech Lead" },
-        { k: "技术方向", v: "LLM Agents · AI Search · Ranking · CV" },
-        { k: "业余构建", v: "AI 教育产品 · 企业 Agent · 师姐带你玩儿AI" },
+        { k: "核心擅长场景", v: "B2B 海外获客 CRM、企业知识库与企微助手、业务 Agent 工作流" },
+        { k: "为什么值得信任", v: "13 年微软消费级 AI 一线落地（Bing / 小冰 / MSN / Edge），非纸上谈兵" },
+        { k: "推进原则", v: "不卖大而空的方案，先拿 1 个最痛环节跑通可验收的真实效果" },
       ],
     },
+    services: {
+      winTitle: "合作方式",
+      winMeta: "轻量起步 · 结果验收",
+      heading: "我可以怎样帮你的团队把 AI 用起来",
+      sub: "不推销重型改造，围绕真实业务瓶颈按需切入：",
+      items: [
+        {
+          num: "01",
+          title: "AI 场景诊断与方案选型",
+          desc: "一起梳理业务里最耗人力的 1–2 个环节，拿你们自己的真实数据实测模型效果，给出不踩坑的技术路径与成本评估。",
+          fit: "适合：想上 AI 但不确定从哪下手、怕花冤枉钱的老板与业务负责人",
+        },
+        {
+          num: "02",
+          title: "业务 Agent 与提效系统落地",
+          desc: "围绕海外获客跟进、企业微盘知识库、企微机器人、文档/标书处理等场景，端到端搭建可运行、易扩展的轻量系统。",
+          fit: "适合：已有明确痛点、希望尽快跑通最小闭环并投入日常使用的团队",
+        },
+        {
+          num: "03",
+          title: "团队 AI 实战陪跑与工作坊",
+          desc: "拒绝空泛讲课——直接用公司真实业务文档和流程带队实操，沉淀成团队可复用的工作流与内部 Skill。",
+          fit: "适合：希望销售、运营或研发团队真正把 AI 用进日常工作的企业",
+        },
+      ],
+      cta: "聊聊你的业务场景 →",
+    },
     experience: {
-      winTitle: "微软履历",
-      winMeta: "2013 – 至今",
-      heading: "微软 13 年消费级 AI 研发",
-      fullResume: "阅读完整双语简历",
+      winTitle: "大厂履历背书",
+      winMeta: "微软 · 2013 – 至今",
+      heading: "13 年微软一线 AI 产品与规模化落地经验",
+      fullResume: "查看完整中英文技术简历",
       items: [
         {
           period: "2022 – 至今",
           role: "Principal Applied Scientist, Tech Lead",
           team: "Microsoft Edge",
-          desc: "带队负责上下文 AI 搜索（Groundedness +5.5、冗余搜索 34% → 8%）、LLM 任务续接 Agent（Edge Journeys）至 GA，以及日均 7,000 万请求的 Site & App Index 平台。",
+          desc: "带队负责浏览器上下文 AI 搜索（准确度与证据贴合度显著提升，冗余搜索成本降为原来的 1/4）、跨消费级与企业级的 LLM 任务 Agent，以及日均 7,000 万次请求的底层索引平台。",
         },
         {
           period: "2020 – 2022",
           role: "Applied Scientist",
           team: "MSN News & Feeds",
-          desc: "从零构建信息流负反馈建模与近实时处理体系，全球上线「隐藏话题」与融合主题/Embedding 的强化降权算法，显著减少用户投诉。",
+          desc: "从零构建全球信息流负反馈建模与近实时排序优化系统，显著降低用户负反馈与投诉。",
         },
         {
           period: "2015 – 2020",
           role: "Applied Scientist",
           team: "微软小冰 · 计算机视觉",
-          desc: "端到端打造小冰个性化颜值测评并成为高流量代表功能；构建 13 万+ 人物识别知识图谱索引，落地实时相机人脸模型与端侧 MobileNet。",
+          desc: "端到端打造小冰高流量爆款视觉功能，搭建 13 万+ 人物识别知识图谱索引，并落地实时相机与嵌入式端侧模型。",
         },
         {
           period: "2013 – 2015",
           role: "Applied Scientist",
-          team: "Bing Search",
-          desc: "搭建中日韩市场直达答案触发流水线，提升中国区答案收益 1.35%，并推动日本与韩国搜索触发及图视排序落地。",
+          team: "Bing Search（中日韩市场）",
+          desc: "搭建跨市场直达答案触发与排序流水线，持续提升核心搜索体验与收益指标。",
         },
       ],
     },
     contact: {
-      winTitle: "联系",
-      winMeta: "欢迎交流",
-      heading: "有想聊的？写信给我。",
-      desc: "如果你在做 AI 教育、企业 Agent 工作流，或者对前面的某个项目和实测感兴趣，随时欢迎通过邮件联系。",
-      resume: "在线简历（支持导出 PDF）",
+      winTitle: "联系合作",
+      winMeta: "24 小时内回复",
+      heading: "说说你的业务里，最耗人力的那个环节。",
+      desc: "不用准备长文档。发一封简短邮件告诉我你的行业、团队规模，以及最想用 AI 提效的 1 个具体场景，我会结合实操经验给你坦诚建议。",
+      promptHint: "例如：「我们做外贸/制造，想自动化找海外客户并跟进邮件」或「微盘几百 GB 资料，想给销售做企微知识助手」",
+      resume: "查看完整技术简历（支持导出 PDF）",
     },
     ui: {
       hint: "← → 或滑动切换",
@@ -70,73 +99,105 @@ const translations = {
       copied: "已复制",
       inspect: "查看大图",
       watchDemo: "播放演示",
-      workPrefix: "作品",
+      casePrefix: "案例",
+      problem: "痛点",
+      solution: "做法",
+      outcome: "产出",
     },
   },
   en: {
-    title: "Chunyan Liu",
+    title: "Chunyan Liu — Applied AI & Business Execution",
     header: {
-      role: "Microsoft Edge",
-      resume: "Résumé",
+      role: "Applied AI & Execution",
+      resume: "Full Résumé",
     },
     nav: {
-      intro: "About",
-      experience: "Experience",
-      projects: "Projects",
+      intro: "Overview",
+      projects: "Cases",
+      services: "Work With Me",
+      experience: "Background",
       contact: "Contact",
     },
     intro: {
-      winTitle: "About",
-      winMeta: "Beijing",
-      role: "Principal Applied Scientist, Microsoft Edge",
-      p1: "I’ve spent thirteen years at Microsoft building consumer AI products across Bing, XiaoIce, MSN, and Microsoft Edge. Today I lead context-aware AI search and LLM task-continuation agents in Edge, taking features from early prototypes to global launch.",
-      p2: "Outside of my day job, I build small, practical AI tools for education and enterprise workflows, and write Shijie Plays AI—sharing first-hand model benchmarks and repeatable workflows in plain language.",
-      ctaProjects: "Browse projects →",
-      ctaResume: "Full résumé",
+      winTitle: "Executive Overview",
+      winMeta: "13 Yrs at Microsoft · Principal Applied Scientist",
+      headline: "Helping teams turn AI from hype into working business systems.",
+      subline: "I’m Chunyan Liu—13 years shipping consumer AI at Microsoft, currently Principal Applied Scientist & Tech Lead in Edge.",
+      p1: "Rather than slide-deck strategy, I focus on the most labor-intensive bottlenecks in real operations—overseas B2B lead-gen, permission-aware enterprise knowledge bases, internal bots, and practical workflows—testing model boundaries first and shipping systems teams actually use.",
+      ctaCases: "View real cases →",
+      ctaServices: "How I help",
       aside: [
-        { k: "Current role", v: "Principal Applied Scientist · Tech Lead" },
-        { k: "Focus areas", v: "LLM Agents · AI Search · Ranking · CV" },
-        { k: "Side projects", v: "AI Education · Enterprise Agents · Shijie Plays AI" },
+        { k: "Where I help most", v: "B2B Lead-Gen CRM · Enterprise KB & Chat Bots · Agent Workflows" },
+        { k: "Track record", v: "13 years shipping global AI at Microsoft (Bing, XiaoIce, MSN, Edge)" },
+        { k: "How we start", v: "Pick one high-friction workflow, ship a working loop fast, then expand" },
       ],
     },
+    services: {
+      winTitle: "How I Can Help",
+      winMeta: "Practical · Outcome-driven",
+      heading: "Three practical ways we can work together",
+      sub: "Start lean around one concrete business bottleneck instead of an oversized transformation:",
+      items: [
+        {
+          num: "01",
+          title: "AI Opportunity Audit & Architecture",
+          desc: "Identify the 1–2 highest-ROI workflows, benchmark leading models on your real data, and deliver a clear build-vs-buy technical plan.",
+          fit: "Best for founders & leads who want an honest technical call before investing",
+        },
+        {
+          num: "02",
+          title: "End-to-End Agent & Workflow Delivery",
+          desc: "Build and ship working internal tools—B2B outreach CRMs, permission-aware enterprise knowledge bots, and document/bid assistants.",
+          fit: "Best for teams with a clear bottleneck ready to put a real tool into daily use",
+        },
+        {
+          num: "03",
+          title: "Hands-On Team Enablement",
+          desc: "Practical workshops built around your own files and processes, leaving your sales, ops, or engineering team with reusable workflows.",
+          fit: "Best for organizations wanting durable internal AI capability, not one-off hype",
+        },
+      ],
+      cta: "Discuss your use case →",
+    },
     experience: {
-      winTitle: "Experience",
-      winMeta: "2013 – Present",
-      heading: "13 Years Building AI at Microsoft",
-      fullResume: "Read full résumé",
+      winTitle: "Track Record",
+      winMeta: "Microsoft · 2013 – Present",
+      heading: "13 Years Shipping AI at Global Scale",
+      fullResume: "Read full technical résumé",
       items: [
         {
           period: "2022 – Now",
           role: "Principal Applied Scientist, Tech Lead",
           team: "Microsoft Edge",
-          desc: "Leading context-aware AI search (groundedness +5.5, unnecessary web searches 34% → 8%), Edge Journeys LLM agent from design to GA, and the 70M-req/day Site & App Index platform.",
+          desc: "Leading context-aware AI search (+5.5 groundedness, cutting unnecessary web calls from 34% to 8%), consumer & enterprise LLM task agents, and a 70M-req/day index platform.",
         },
         {
           period: "2020 – 2022",
           role: "Applied Scientist",
           team: "MSN News & Feeds",
-          desc: "Built negative-feedback modeling for the MSN feed from scratch, shipping topic and embedding demotion globally to resolve a large share of user complaints.",
+          desc: "Built negative-feedback modeling and near-real-time demotion from scratch for the global MSN feed, resolving a major share of user complaints.",
         },
         {
           period: "2015 – 2020",
           role: "Applied Scientist",
           team: "XiaoIce · Computer Vision",
-          desc: "Designed and shipped XiaoIce’s personalized face-beauty feature end to end; built a 130K+ celebrity index and shipped real-time face models and on-device MobileNet.",
+          desc: "Shipped flagship high-traffic vision features end to end, built a 130K+ celebrity recognition index, and deployed real-time & on-device MobileNet models.",
         },
         {
           period: "2013 – 2015",
           role: "Applied Scientist",
-          team: "Bing Search",
-          desc: "Built answer-triggering pipelines for China, Japan, and Korea, raising answer surplus by 1.35% in China and porting image and video rankers to Korea.",
+          team: "Bing Search (CJK Markets)",
+          desc: "Built answer-triggering and ranking pipelines across China, Japan, and Korea, improving precision, recall, and answer surplus.",
         },
       ],
     },
     contact: {
-      winTitle: "Contact",
-      winMeta: "Say hello",
-      heading: "Want to chat? Send a note.",
-      desc: "If you’re working on AI in education, enterprise agent workflows, or want to exchange notes on any project here, I’d love to hear from you.",
-      resume: "Online Résumé (PDF export)",
+      winTitle: "Get in Touch",
+      winMeta: "Reply within 24h",
+      heading: "Tell me the most time-consuming bottleneck in your team.",
+      desc: "No formal brief needed. Send a short note with your industry and one workflow you want AI to solve—I’ll reply with a candid assessment.",
+      promptHint: 'e.g. "We export industrial products and want to automate lead sourcing & outreach" or "Our sales team needs a permission-aware internal knowledge bot"',
+      resume: "Full Technical Résumé (PDF export)",
     },
     ui: {
       hint: "← → or swipe",
@@ -144,7 +205,10 @@ const translations = {
       copied: "Copied",
       inspect: "Full view",
       watchDemo: "Play demo",
-      workPrefix: "Project",
+      casePrefix: "Case",
+      problem: "Problem",
+      solution: "Approach",
+      outcome: "Outcome",
     },
   },
 };
@@ -170,7 +234,9 @@ function getInitialLang() {
 }
 
 function getInitialSlide() {
-  const param = Number(new URLSearchParams(window.location.search).get("slide"));
+  const raw = new URLSearchParams(window.location.search).get("slide");
+  if (raw === null) return 0;
+  const param = Number(raw);
   if (!Number.isNaN(param) && param >= 0) return param;
   return 0;
 }
@@ -194,8 +260,12 @@ function renderDeck(lang) {
   slidesMeta = [];
   const htmlParts = [];
 
-  // 1. Intro window
-  slidesMeta.push({ group: "intro", label: d.intro.winTitle });
+  const servicesIdx = 1 + projects.length;
+  const expIdx = servicesIdx + 1;
+  const contactIdx = expIdx + 1;
+
+  // Slide 0: Executive Overview
+  slidesMeta.push({ group: "intro", label: d.nav.intro });
   htmlParts.push(`
     <section class="slide-window" data-slide-index="0" data-group="intro" aria-label="${escapeHtml(d.intro.winTitle)}">
       <div class="win-bar">
@@ -205,15 +275,14 @@ function renderDeck(lang) {
       <div class="win-body">
         <div class="intro-layout">
           <div>
-            <h1 class="intro-name">Chunyan Liu</h1>
-            <p class="intro-role">${escapeHtml(d.intro.role)}</p>
+            <h1 class="hero-statement">${escapeHtml(d.intro.headline)}</h1>
+            <p class="intro-subline">${escapeHtml(d.intro.subline)}</p>
             <div class="intro-copy">
               <p>${escapeHtml(d.intro.p1)}</p>
-              <p>${escapeHtml(d.intro.p2)}</p>
             </div>
             <div class="intro-actions">
-              <button class="btn-solid" type="button" data-jump-index="2">${escapeHtml(d.intro.ctaProjects)}</button>
-              <a class="btn-ghost" href="./resume.html">${escapeHtml(d.intro.ctaResume)}</a>
+              <button class="btn-solid" type="button" data-jump-index="1">${escapeHtml(d.intro.ctaCases)}</button>
+              <button class="btn-ghost" type="button" data-jump-index="${servicesIdx}">${escapeHtml(d.intro.ctaServices)}</button>
             </div>
           </div>
           <aside class="intro-aside">
@@ -232,40 +301,9 @@ function renderDeck(lang) {
     </section>
   `);
 
-  // 2. Experience window
-  slidesMeta.push({ group: "experience", label: d.experience.winTitle });
-  htmlParts.push(`
-    <section class="slide-window" data-slide-index="1" data-group="experience" aria-label="${escapeHtml(d.experience.winTitle)}">
-      <div class="win-bar">
-        <span class="win-bar-title">${escapeHtml(d.experience.winTitle)}</span>
-        <span>${escapeHtml(d.experience.winMeta)}</span>
-      </div>
-      <div class="win-body exp-body">
-        <div class="exp-head">
-          <h2 class="exp-heading">${escapeHtml(d.experience.heading)}</h2>
-          <a class="text-action" href="./resume.html">${escapeHtml(d.experience.fullResume)}</a>
-        </div>
-        <ol class="exp-list">
-          ${d.experience.items
-            .map(
-              (item) => `
-            <li class="exp-row">
-              <div class="exp-period">${escapeHtml(item.period)}</div>
-              <div>
-                <h3 class="exp-title">${escapeHtml(item.role)} <span class="exp-team">— ${escapeHtml(item.team)}</span></h3>
-                <p class="exp-desc">${escapeHtml(item.desc)}</p>
-              </div>
-            </li>`
-            )
-            .join("")}
-        </ol>
-      </div>
-    </section>
-  `);
-
-  // 3..N. One clean sliding window per project
+  // Slides 1..N: Real Cases (Enterprise first, then consumer & open source)
   projects.forEach((p, pIdx) => {
-    const slideIdx = 2 + pIdx;
+    const slideIdx = 1 + pIdx;
     const copy = p[lang] || p.zh;
     const hasVideo = Boolean(p.video && p.video.trim());
     const extraLinks = (p.links || []).filter((l) => l.url && l.url.trim());
@@ -292,7 +330,7 @@ function renderDeck(lang) {
     htmlParts.push(`
       <section class="slide-window" data-slide-index="${slideIdx}" data-group="projects" aria-label="${escapeHtml(copy.title)}">
         <div class="win-bar">
-          <span class="win-bar-title">${escapeHtml(d.ui.workPrefix)} ${pIdx + 1} / ${projects.length}</span>
+          <span class="win-bar-title">${escapeHtml(d.ui.casePrefix)} ${pIdx + 1} / ${projects.length}</span>
           <span>${escapeHtml(copy.meta)}</span>
         </div>
         <div class="win-body">
@@ -312,9 +350,22 @@ function renderDeck(lang) {
               </span>
             </button>
 
-            <div>
+            <div class="case-detail">
               <h2 class="project-name">${escapeHtml(copy.title)}</h2>
-              <p class="project-desc">${escapeHtml(copy.desc)}</p>
+              <dl class="case-points">
+                <div class="case-point">
+                  <dt>${escapeHtml(d.ui.problem)}</dt>
+                  <dd>${escapeHtml(copy.problem)}</dd>
+                </div>
+                <div class="case-point">
+                  <dt>${escapeHtml(d.ui.solution)}</dt>
+                  <dd>${escapeHtml(copy.solution)}</dd>
+                </div>
+                <div class="case-point is-outcome">
+                  <dt>${escapeHtml(d.ui.outcome)}</dt>
+                  <dd>${escapeHtml(copy.outcome)}</dd>
+                </div>
+              </dl>
               <div class="project-tags">
                 ${(copy.tags || []).map((t) => `<span>${escapeHtml(t)}</span>`).join("")}
               </div>
@@ -326,8 +377,74 @@ function renderDeck(lang) {
     `);
   });
 
-  // Final Contact window
-  const contactIdx = 2 + projects.length;
+  // Services / How I Can Help window
+  slidesMeta.push({ group: "services", label: d.services.winTitle });
+  htmlParts.push(`
+    <section class="slide-window" data-slide-index="${servicesIdx}" data-group="services" aria-label="${escapeHtml(d.services.winTitle)}">
+      <div class="win-bar">
+        <span class="win-bar-title">${escapeHtml(d.services.winTitle)}</span>
+        <span>${escapeHtml(d.services.winMeta)}</span>
+      </div>
+      <div class="win-body services-body">
+        <div class="services-head">
+          <div>
+            <h2 class="exp-heading">${escapeHtml(d.services.heading)}</h2>
+            <p class="services-sub">${escapeHtml(d.services.sub)}</p>
+          </div>
+          <button class="btn-solid btn-sm" type="button" data-jump-index="${contactIdx}">${escapeHtml(d.services.cta)}</button>
+        </div>
+
+        <div class="services-grid">
+          ${d.services.items
+            .map(
+              (s) => `
+            <article class="service-card">
+              <div>
+                <div class="service-num">${escapeHtml(s.num)}</div>
+                <h3 class="service-title">${escapeHtml(s.title)}</h3>
+                <p class="service-desc">${escapeHtml(s.desc)}</p>
+              </div>
+              <p class="service-fit">${escapeHtml(s.fit)}</p>
+            </article>`
+            )
+            .join("")}
+        </div>
+      </div>
+    </section>
+  `);
+
+  // Experience / Trust Proof window
+  slidesMeta.push({ group: "experience", label: d.experience.winTitle });
+  htmlParts.push(`
+    <section class="slide-window" data-slide-index="${expIdx}" data-group="experience" aria-label="${escapeHtml(d.experience.winTitle)}">
+      <div class="win-bar">
+        <span class="win-bar-title">${escapeHtml(d.experience.winTitle)}</span>
+        <span>${escapeHtml(d.experience.winMeta)}</span>
+      </div>
+      <div class="win-body exp-body">
+        <div class="exp-head">
+          <h2 class="exp-heading">${escapeHtml(d.experience.heading)}</h2>
+          <a class="text-action" href="./resume.html">${escapeHtml(d.experience.fullResume)} ↗</a>
+        </div>
+        <ol class="exp-list">
+          ${d.experience.items
+            .map(
+              (item) => `
+            <li class="exp-row">
+              <div class="exp-period">${escapeHtml(item.period)}</div>
+              <div>
+                <h3 class="exp-title">${escapeHtml(item.role)} <span class="exp-team">— ${escapeHtml(item.team)}</span></h3>
+                <p class="exp-desc">${escapeHtml(item.desc)}</p>
+              </div>
+            </li>`
+            )
+            .join("")}
+        </ol>
+      </div>
+    </section>
+  `);
+
+  // Contact window
   slidesMeta.push({ group: "contact", label: d.contact.winTitle });
   htmlParts.push(`
     <section class="slide-window" data-slide-index="${contactIdx}" data-group="contact" aria-label="${escapeHtml(d.contact.winTitle)}">
@@ -339,6 +456,7 @@ function renderDeck(lang) {
         <div class="contact-layout">
           <h2 class="contact-heading">${escapeHtml(d.contact.heading)}</h2>
           <p class="contact-desc">${escapeHtml(d.contact.desc)}</p>
+          <p class="contact-prompt-hint">${escapeHtml(d.contact.promptHint)}</p>
           <div class="contact-email-box">
             <a class="contact-email-link" href="mailto:xiaocliu007@outlook.com">xiaocliu007@outlook.com</a>
             <button class="copy-chip" id="copy-email" type="button" data-email="xiaocliu007@outlook.com">${escapeHtml(d.ui.copy)}</button>
@@ -448,7 +566,7 @@ function openLightbox(projectIdx, forceType) {
   const src = type === "video" ? p.video : p.screenshot;
 
   titleEl.textContent = copy.title;
-  if (captionEl) captionEl.textContent = copy.desc;
+  if (captionEl) captionEl.textContent = `${copy.solution} ${copy.outcome}`;
 
   bodyEl.innerHTML = "";
   if (type === "video") {
@@ -533,14 +651,12 @@ document.addEventListener("DOMContentLoaded", () => {
       { passive: true }
     );
 
-    // Smooth vertical mouse wheel -> horizontal slide switching
     let wheelLock = false;
     track.addEventListener(
       "wheel",
       (e) => {
         if (lightboxOpen) return;
         if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && Math.abs(e.deltaY) > 12) {
-          // Allow vertical scroll inside a window if its body overflows
           const winBody = e.target.closest(".win-body");
           if (winBody && winBody.scrollHeight > winBody.clientHeight + 4) {
             const atTop = winBody.scrollTop <= 0 && e.deltaY < 0;
@@ -626,7 +742,6 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    // Clicking a peeking neighbor window slides it into center focus
     const clickedWin = e.target.closest(".slide-window");
     if (clickedWin && !clickedWin.classList.contains("is-active")) {
       const idx = Number(clickedWin.getAttribute("data-slide-index"));

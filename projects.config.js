@@ -1,76 +1,107 @@
 /**
- * 项目展示配置（一处修改，全站生效）
+ * 项目与实战案例配置（一处修改，全站生效）
+ * 排序已按企业/业务决策者关注度优化：B2B 获客与企业知识库置顶，其余产品随后展示全栈手感。
  *
- * 如何添加真实截图 / 短视频 / 外链：
- * 1. 截图放到：assets/images/<文件名>.png（或 .jpg / .webp），建议 16:10 或 16:9
- * 2. 短视频放到：assets/videos/<文件名>.mp4，建议 15–45 秒、H.264 编码、< 10MB
- * 3. 在对应项目里填上 screenshot / video / primaryUrl / links，保存并 git push 即可。
- *    留空（""）的元素会自动隐藏，不会出现破图或死链。
+ * 如何替换真实截图 / 短视频 / 外链：
+ * 1. 截图放到：assets/images/<文件名>.png（建议 16:10）
+ * 2. 短视频放到：assets/videos/<文件名>.mp4（建议 15–45 秒、H.264、< 10MB）
+ * 3. 在对应项目里填上 screenshot / video / videoDuration / primaryUrl / links 即可。
  */
 window.PROJECTS_CONFIG = [
   {
-    id: "errorbook",
-    screenshot: "./assets/images/errorbook.png",
-    video: "",      // 例如："./assets/videos/errorbook-demo.mp4"
-    videoDuration: "", // 例如："0:30"
-    primaryUrl: "", // 例如："https://your-errorbook-url.com"
-    links: [
-      // { label: { zh: "在线体验", en: "Live Site" }, url: "https://..." },
-      // { label: { zh: "小红书", en: "Xiaohongshu" }, url: "https://..." },
-    ],
+    id: "adt",
+    screenshot: "./assets/images/adt-crm.png",
+    video: "",
+    videoDuration: "",
+    primaryUrl: "",
+    links: [],
     zh: {
-      meta: "AI × 教育",
-      title: "鸭叽 AI 错题本",
-      desc: "面向家庭复习场景的 AI 作业批改与错题整理工具（Web + 微信小程序）。串联拍照核对、题图去手写与矢量重塑、举一反三到一键打印练习卷，降低家长和孩子的日常整理成本。",
-      tags: ["Web", "微信小程序", "Multimodal AI"],
+      meta: "企业案例 · B2B 出海获客",
+      title: "B2B 海外获客与跟进 CRM",
+      problem: "制造出海团队靠人工搜海外客户、找邮箱、写英文开发信并盯跟进，耗人力且转化低。",
+      solution: "搭建自动化线索发现、相关性打分、多源邮箱核验、个性化英文开发信与到期跟进系统，坚持发信前人审把关。",
+      outcome: "已在实际业务中沉淀 3,600+ 海外科研与工业线索，推进 300+ 客户触达，业务员专注高意向回复。",
+      tags: ["海外获客", "多源邮箱核验", "人审发信", "生产运行"],
     },
     en: {
-      meta: "AI × EDUCATION",
+      meta: "Enterprise Case · B2B Export",
+      title: "Overseas B2B Lead-Gen & Outreach CRM",
+      problem: "Export sales teams spend hours manually sourcing overseas leads, verifying emails, writing English outreach, and tracking follow-ups.",
+      solution: "Built an end-to-end pipeline connecting lead discovery, relevance scoring, multi-source email verification, tailored English drafts, and follow-up tracking—with human review before sending.",
+      outcome: "Running in production with 3,600+ qualified leads and 300+ contacts reached, freeing reps to focus on replies.",
+      tags: ["Lead-Gen", "Email Verification", "Human-in-the-Loop", "Production"],
+    },
+  },
+  {
+    id: "enterprise",
+    screenshot: "./assets/images/enterprise-kb.png",
+    video: "",
+    videoDuration: "",
+    primaryUrl: "",
+    links: [],
+    zh: {
+      meta: "企业案例 · 内部知识与协作",
+      title: "企业知识库与企微 AI 助手",
+      problem: "团队微盘资料庞大难检索、群聊里的终版参数无人同步，销售查产品信息与写标书反复问人。",
+      solution: "以企业微信和微盘为入口，按部门权限边界同步 PDF/Word/Excel/PPT 终版文档，并用可扩展的 Skill / MCP 架构连接问答、报表与文档流程。",
+      outcome: "员工在熟悉的群聊里直接 @ 助手查参数、更新资料，知识沉淀可持续复用，后续接入新业务流程无需推倒重来。",
+      tags: ["企微机器人", "权限可控", "多格式文档", "MCP / Skill"],
+    },
+    en: {
+      meta: "Enterprise Case · Knowledge & Ops",
+      title: "Enterprise Knowledge Base & WeCom Agent",
+      problem: "Hundreds of GBs of team files sit scattered across drives and group chats; sales and support repeatedly hunt for final specs.",
+      solution: "Designed a permission-aware knowledge layer syncing final PDF/Word/Excel/PPT docs from drives and chats, exposed to a WeCom bot and extensible Skill / MCP workflows.",
+      outcome: "Teams query specs and update knowledge right inside daily chat, with a modular architecture ready for quoting and bid workflows.",
+      tags: ["Enterprise Bot", "ACL Permissions", "Office Docs", "MCP / Skills"],
+    },
+  },
+  {
+    id: "errorbook",
+    screenshot: "./assets/images/errorbook.png",
+    video: "",
+    videoDuration: "",
+    primaryUrl: "",
+    links: [],
+    zh: {
+      meta: "全栈产品 · AI × 教育",
+      title: "鸭叽 AI 错题本",
+      problem: "家长和孩子整理纸质错题需要抄题、剪贴、手动画图，复习门槛太高，很难坚持。",
+      solution: "从 0 到 1 打造 Web 与微信小程序：拍照核对、去手写与几何题图矢量重塑、举一反三到一键打印练习卷。",
+      outcome: "验证了从多模态视觉模型调优、成本控制到低门槛 C 端交互的完整闭环能力。",
+      tags: ["Web + 小程序", "多模态识图", "一键打印"],
+    },
+    en: {
+      meta: "Full-Stack Product · AI × Education",
       title: "Yaji AI Errorbook",
-      desc: "An AI homework review and mistake-tracking tool (Web & WeChat Mini Program) for families. Connects photo capture, diagram cleanup and reconstruction, similar-problem practice, and one-click printable worksheets.",
-      tags: ["Web", "WeChat Mini Program", "Multimodal AI"],
+      problem: "Parents and students rarely stick with paper mistake notebooks because copying questions and redrawing diagrams is tedious.",
+      solution: "Built a Web and WeChat Mini Program connecting photo review, handwriting removal, diagram reconstruction, similar-problem generation, and printable sheets.",
+      outcome: "Demonstrates end-to-end delivery from multimodal model tuning and cost control to frictionless consumer UX.",
+      tags: ["Web & Mini Program", "Multimodal AI", "Printable PDF"],
     },
   },
   {
     id: "anchor",
     screenshot: "./assets/images/anchor.png",
-    video: "",      // 例如："./assets/videos/anchor-demo.mp4"
-    videoDuration: "",
-    primaryUrl: "",
-    links: [
-      // { label: { zh: "产品介绍", en: "Overview" }, url: "https://..." },
-    ],
-    zh: {
-      meta: "桌面工具",
-      title: "Anchor · macOS 窗口专注保护",
-      desc: "轻量、人性化的窗口级专注保护工具。通过菜单栏与全局快捷键锁定当前工作窗口，挡住多窗口来回切换带来的注意力碎片化，同时为突发事项保留随时优雅退出的余地。",
-      tags: ["macOS", "Menu Bar", "专注保护"],
-    },
-    en: {
-      meta: "DESKTOP APP",
-      title: "Anchor · macOS Focus Utility",
-      desc: "A lightweight, humane window-level focus tool for macOS. Lock into your active window via the menu bar or shortcut to curb context-switching, while keeping a calm escape hatch for real interruptions.",
-      tags: ["macOS", "Menu Bar", "Focus"],
-    },
-  },
-  {
-    id: "adt",
-    screenshot: "./assets/images/adt-crm.png",
-    video: "",      // 例如："./assets/videos/adt-demo.mp4"
+    video: "",
     videoDuration: "",
     primaryUrl: "",
     links: [],
     zh: {
-      meta: "B2B 出海",
-      title: "ADT 海外获客与跟进 CRM",
-      desc: "面向 B2B 制造出海团队的智能获客与邮件跟进系统。基于分阶段评估流水线串联线索发现、相关性打分、多源邮箱核验、个性化英文开发信生成与跟进看板，坚持发信前人审与端到端可追溯。",
-      tags: ["Lead-Gen Pipeline", "Email CRM", "Human-in-the-Loop"],
+      meta: "桌面端产品 · 效率工具",
+      title: "Anchor · macOS 窗口专注保护",
+      problem: "多窗口并行办公极易走神，但市面上的强硬锁屏工具一遇紧急消息就把人卡死。",
+      solution: "设计并实现轻量 macOS 菜单栏应用，快捷键一键锁定当前工作窗口、柔和调暗背景并保留随时优雅退出的通道。",
+      outcome: "体现克制、零困惑的工具设计审美与原生桌面端落地能力。",
+      tags: ["macOS", "原生桌面端", "零困惑体验"],
     },
     en: {
-      meta: "B2B EXPORT",
-      title: "ADT Overseas Lead-Gen & Outreach CRM",
-      desc: "An AI-assisted B2B lead-generation and outreach CRM for industrial export teams. Connects lead discovery, relevance scoring, multi-source email verification, personalized English outreach, and follow-up tracking with human-in-the-loop review.",
-      tags: ["Lead-Gen Pipeline", "Email CRM", "Human-in-the-Loop"],
+      meta: "Desktop Product · Utility",
+      title: "Anchor · macOS Window Focus",
+      problem: "Multi-window work fragments attention, yet strict blockers get in the way when real interruptions happen.",
+      solution: "Built a lightweight macOS menu-bar utility that locks your active window via shortcut, dims distractions, and keeps a calm escape hatch.",
+      outcome: "Reflects disciplined product craft and native desktop execution.",
+      tags: ["macOS", "Desktop App", "Calm UX"],
     },
   },
   {
@@ -78,22 +109,23 @@ window.PROJECTS_CONFIG = [
     screenshot: "./assets/images/shijie-ai.png",
     video: "",
     videoDuration: "",
-    primaryUrl: "", // 例如小红书主页链接
-    links: [
-      // { label: { zh: "小红书主页", en: "Xiaohongshu" }, url: "https://..." },
-      // { label: { zh: "公众号", en: "WeChat" }, url: "https://..." },
-    ],
+    primaryUrl: "",
+    links: [],
     zh: {
-      meta: "内容与实测",
+      meta: "方法论与传播 · 实战专栏",
       title: "师姐带你玩儿AI",
-      desc: "面向非技术与跨界实践者的 AI 实战专栏。聚焦一手模型实测对比、工具排雷选型与可直接复用的落地工作流，力求克制、可验证、说人话。",
-      tags: ["小红书", "公众号", "一线实测"],
+      problem: "AI 工具层出不穷，非技术管理者和业务团队很难分辨哪些真有用、哪些只是营销概念。",
+      solution: "持续输出一手模型脏数据实测、工具排雷选型指南，以及业务团队可直接照着跑的工作流清单。",
+      outcome: "能把复杂的底层模型能力，用业务听得懂的大白话讲清楚并带队落地。",
+      tags: ["小红书 / 公众号", "一手实测", "选型排雷"],
     },
     en: {
-      meta: "WRITING",
+      meta: "Writing & Advisory · Field Notes",
       title: "Shijie Plays AI",
-      desc: "Practical AI field notes for non-specialists and cross-disciplinary builders. Focused on first-hand model benchmarks, candid tool selection guides, and repeatable workflows.",
-      tags: ["Xiaohongshu", "WeChat", "Field Notes"],
+      problem: "With AI tools launching daily, non-technical leaders struggle to separate dependable tools from hype.",
+      solution: "Publish hands-on model benchmarks on messy real data, candid tool selection guides, and copy-ready workflows.",
+      outcome: "Translates complex AI trade-offs into plain decisions business teams can act on immediately.",
+      tags: ["Field Notes", "Benchmarks", "Workflows"],
     },
   },
   {
@@ -106,36 +138,20 @@ window.PROJECTS_CONFIG = [
       { label: { zh: "GitHub 仓库", en: "GitHub Repo" }, url: "https://github.com/xiaocliuAI/naval-skill" },
     ],
     zh: {
-      meta: "开源 Skill",
+      meta: "开源实践 · Agent Skill",
       title: "naval-advisor",
-      desc: "将《纳瓦尔宝典》思维模型封装为跨平台 AI Agent Skill，作为职业选择、项目取舍与个人决策时的冷静校准器；日常写代码与处理事务时自动保持静默。",
-      tags: ["Open Source", "Agent Skill", "Mental Models"],
+      problem: "通用 AI 助手缺乏清晰的触发边界与思考框架，容易在不需要时强行说教。",
+      solution: "将《纳瓦尔宝典》决策模型封装为跨平台开源 Skill，只在方向与取舍问题上触发，日常编码和事务工作自动静默。",
+      outcome: "展示标准化、可复用、跨 Agent（Copilot / Claude Code / Codex）的 Skill 工程封装实践。",
+      tags: ["开源", "跨 Agent Skill", "场景化触发"],
     },
     en: {
-      meta: "OPEN SOURCE",
+      meta: "Open Source · Agent Skill",
       title: "naval-advisor",
-      desc: "An open-source cross-agent Skill built on the mental models of The Almanack of Naval Ravikant. Serves as a calm sounding board for career and direction choices, staying silent during routine technical work.",
-      tags: ["Open Source", "Agent Skill", "Mental Models"],
-    },
-  },
-  {
-    id: "enterprise",
-    screenshot: "./assets/images/enterprise-kb.png",
-    video: "",
-    videoDuration: "",
-    primaryUrl: "",
-    links: [],
-    zh: {
-      meta: "企业实践",
-      title: "企业 AI 知识库与 Agent 架构实践",
-      desc: "面向真实企业环境的知识库与对话助手落地探索：处理微盘与群聊资料的权限边界、版本持续更新以及常见办公文档协作，并用可扩展的 Skill / MCP 架构接入日常工作流。",
-      tags: ["Knowledge Base", "MCP / Skills", "Workflow"],
-    },
-    en: {
-      meta: "ENTERPRISE",
-      title: "Enterprise AI Knowledge & Agent Workflows",
-      desc: "Hands-on architecture and practice for enterprise knowledge bases and conversational agents: permission boundaries, continuous sync from team drives and chats, office docs, and extensible Skill / MCP integration.",
-      tags: ["Knowledge Base", "MCP / Skills", "Workflow"],
+      problem: "Generic AI assistants often lack clear trigger boundaries and structured thinking models.",
+      solution: "Packaged Naval Ravikant’s mental models into an open-source cross-agent Skill that activates only for strategic decisions and stays silent during routine tasks.",
+      outcome: "Illustrates clean, portable Skill engineering across Copilot, Claude Code, and Codex.",
+      tags: ["Open Source", "Cross-Agent Skill", "Structured Prompting"],
     },
   },
 ];
