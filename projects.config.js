@@ -10,7 +10,7 @@
 window.PROJECTS_CONFIG = [
   {
     id: "errorbook",
-    screenshot: "", // 例如："./assets/images/errorbook.png"
+    screenshot: "./assets/images/errorbook.png",
     video: "",      // 例如："./assets/videos/errorbook-demo.mp4"
     videoDuration: "", // 例如："0:30"
     primaryUrl: "", // 例如："https://your-errorbook-url.com"
@@ -33,7 +33,7 @@ window.PROJECTS_CONFIG = [
   },
   {
     id: "anchor",
-    screenshot: "", // 例如："./assets/images/anchor.png"
+    screenshot: "./assets/images/anchor.png",
     video: "",      // 例如："./assets/videos/anchor-demo.mp4"
     videoDuration: "",
     primaryUrl: "",
@@ -55,7 +55,7 @@ window.PROJECTS_CONFIG = [
   },
   {
     id: "adt",
-    screenshot: "", // 例如："./assets/images/adt-crm.png"
+    screenshot: "./assets/images/adt-crm.png",
     video: "",      // 例如："./assets/videos/adt-demo.mp4"
     videoDuration: "",
     primaryUrl: "",
@@ -75,7 +75,7 @@ window.PROJECTS_CONFIG = [
   },
   {
     id: "shijie",
-    screenshot: "", // 例如："./assets/images/shijie-ai.png"
+    screenshot: "./assets/images/shijie-ai.png",
     video: "",
     videoDuration: "",
     primaryUrl: "", // 例如小红书主页链接
@@ -98,7 +98,7 @@ window.PROJECTS_CONFIG = [
   },
   {
     id: "naval",
-    screenshot: "", // 例如："./assets/images/naval-skill.png"
+    screenshot: "./assets/images/naval-skill.png",
     video: "",
     videoDuration: "",
     primaryUrl: "https://github.com/xiaocliuAI/naval-skill",
@@ -120,7 +120,7 @@ window.PROJECTS_CONFIG = [
   },
   {
     id: "enterprise",
-    screenshot: "", // 例如："./assets/images/enterprise-kb.png"
+    screenshot: "./assets/images/enterprise-kb.png",
     video: "",
     videoDuration: "",
     primaryUrl: "",
